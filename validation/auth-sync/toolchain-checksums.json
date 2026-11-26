@@ -1,0 +1,65 @@
+[
+  {
+    "url": "https://storage.googleapis.com/flutter_infra_release/releases/stable/linux/flutter_linux_3.47.7-stable.tar.xz",
+    "archive": "flutter.tar.xz",
+    "algorithm": "sha256",
+    "expected": "af7455f540df951184c7953fbe3cf884766e7541dacf8571f9f582db03dd6230",
+    "sha256": "af7455f540df951184c7953fbe3cf884766e7541dacf8571f9f582db03dd6230"
+  },
+  {
+    "url": "https://corretto.aws/downloads/latest/amazon-corretto-17-x64-linux-jdk.tar.gz",
+    "archive": "jdk17.tar.gz",
+    "algorithm": "md5",
+    "expected": "c31a8191e0681b3f4d2d49c17a2b51e8",
+    "sha256": "d8a350b5988f58e6186ddc1db584af170e9d56862816d4a578e9570d85307e2c"
+  },
+  {
+    "url": "https://dl.google.com/android/repository/platform-36_r02.zip",
+    "archive": "platform-36_r02.zip",
+    "algorithm": "sha1",
+    "expected": "2c1a80dd4d9f7d0e6dd336ec603d9b5c55a6f576",
+    "sha256": "37607369a28c5b640b3a7998868d45898ebcb777565a0e85f9acf36f29631d2e"
+  },
+  {
+    "url": "https://dl.google.com/android/repository/android-ndk-r28c-linux.zip",
+    "archive": "android-ndk-r28c-linux.zip",
+    "algorithm": "sha1",
+    "expected": "a7b54a5de87fecd125a17d54f73c446199e72a64",
+    "sha256": "dfb20d396df28ca02a8c708314b814a4d961dc9074f9a161932746f815aa552f"
+  },
+  {
+    "url": "https://dl.google.com/android/repository/build-tools_r36_linux.zip",
+    "archive": "build-tools_r36_linux.zip",
+    "algorithm": "sha1",
+    "expected": "b0b6376977657e8ad9b969bacf4093601da2c6fb",
+    "sha256": "5d9ac77fb6ff43d9da518a337b4fcf8f9097113df531d99ccefe80ef7ce8250b"
+  },
+  {
+    "url": "https://dl.google.com/android/repository/commandlinetools-linux-16111833_latest.zip",
+    "archive": "commandlinetools-linux-16111833_latest.zip",
+    "algorithm": "sha1",
+    "expected": "e025545c62a8e64c7559119566a569fb1dec5f60",
+    "sha256": "0877a1d048fe4a24efe2eff536ca4223f7adeb58648bb81909d33c446918cfa8"
+  },
+  {
+    "url": "https://dl.google.com/android/repository/cmake-3.22.1-linux.zip",
+    "archive": "cmake-3.22.1-linux.zip",
+    "algorithm": "sha1",
+    "expected": "fd0a48b4a758310df8c7aa51f59840ed48fe7ed8",
+    "sha256": "9196644852a978012caf7a4067ba1898debf6cc204c3341562771e31080d6869"
+  },
+  {
+    "url": "https://dl.google.com/android/repository/platform-tools_r37.0.3-linux.zip",
+    "archive": "platform-tools_r37.0.3-linux.zip",
+    "algorithm": "sha1",
+    "expected": "e1579b288a7ae4e9bc28dedec6a154d78b3c04ed",
+    "sha256": "214548146cadb2ca3508143d8a1d4be4c59de5bb837253e3ede89ed74cf450d1"
+  },
+  {
+    "url": "https://downloads.gradle.org/distributions/gradle-9.3.1-bin.zip",
+    "archive": "gradle-9.3.1-bin.zip",
+    "algorithm": "sha256",
+    "expected": "b266d5ff6b90eada6dc3b20cb090e3731302e553a27c5d3e4df1f0d76beaff06",
+    "sha256": "b266d5ff6b90eada6dc3b20cb090e3731302e553a27c5d3e4df1f0d76beaff06"
+  }
+]

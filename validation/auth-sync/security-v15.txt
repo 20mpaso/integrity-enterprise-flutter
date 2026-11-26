@@ -1,0 +1,6 @@
+Post-deployment review 9 November 2026
+New deliveries and receipt_counters tables: RLS enabled, no direct anon/authenticated SELECT grants.
+Their no-policy INFO notices are intentional: commands enforce session, business and role checks.
+Existing three public membership-helper SECURITY DEFINER warnings unchanged; Auth leaked-password-protection warning unchanged.
+Migration 20261109125702 confirmed in live migration history.
+Disposable test business and four Auth users removed; zero remain. No real business records modified.

@@ -1,0 +1,27 @@
+00:00 +0: loading /workspace/scratch/61db85cbdb30/recovered/IntegrityEnterpriseFlutter/test/ledger_test.dart
+00:00 +0: /workspace/scratch/61db85cbdb30/recovered/IntegrityEnterpriseFlutter/test/ledger_test.dart: Exact money parser and Malawi dates
+00:00 +1: /workspace/scratch/61db85cbdb30/recovered/IntegrityEnterpriseFlutter/test/ledger_test.dart: Opening balances do not count as profit
+00:00 +2: /workspace/scratch/61db85cbdb30/recovered/IntegrityEnterpriseFlutter/test/ledger_test.dart: Purchase, agent sale, discount, expense and hand-in reconcile
+00:00 +3: /workspace/scratch/61db85cbdb30/recovered/IntegrityEnterpriseFlutter/test/ledger_test.dart: Weighted costs exhaust exactly including agent stock
+00:00 +4: /workspace/scratch/61db85cbdb30/recovered/IntegrityEnterpriseFlutter/test/ledger_test.dart: Invalid operations never mutate ledger
+00:00 +5: /workspace/scratch/61db85cbdb30/recovered/IntegrityEnterpriseFlutter/test/ledger_test.dart: Refund returns original cost and retains receipt names
+00:00 +6: /workspace/scratch/61db85cbdb30/recovered/IntegrityEnterpriseFlutter/test/ledger_test.dart: Damage, withdrawal and undo retain an audit trail
+00:00 +7: /workspace/scratch/61db85cbdb30/recovered/IntegrityEnterpriseFlutter/test/ledger_test.dart: Date filtering excludes other periods
+00:00 +8: /workspace/scratch/61db85cbdb30/recovered/IntegrityEnterpriseFlutter/test/ledger_test.dart: Tampered totals and invalid dates are rejected
+00:00 +9: /workspace/scratch/61db85cbdb30/recovered/IntegrityEnterpriseFlutter/test/ledger_test.dart: 15 original JavaScript fixture states reconcile in Dart
+00:00 +10: /workspace/scratch/61db85cbdb30/recovered/IntegrityEnterpriseFlutter/test/workflow_test.dart: Sale creates native Flutter receipt, persists, prints and shares
+00:00 +11: /workspace/scratch/61db85cbdb30/recovered/IntegrityEnterpriseFlutter/test/workflow_test.dart: Sale creates native Flutter receipt, persists, prints and shares
+00:00 +12: /workspace/scratch/61db85cbdb30/recovered/IntegrityEnterpriseFlutter/test/workflow_test.dart: Sale creates native Flutter receipt, persists, prints and shares
+00:00 +13: /workspace/scratch/61db85cbdb30/recovered/IntegrityEnterpriseFlutter/test/workflow_test.dart: Sale creates native Flutter receipt, persists, prints and shares
+00:00 +14: /workspace/scratch/61db85cbdb30/recovered/IntegrityEnterpriseFlutter/test/workflow_test.dart: Sale creates native Flutter receipt, persists, prints and shares
+00:00 +15: /workspace/scratch/61db85cbdb30/recovered/IntegrityEnterpriseFlutter/test/workflow_test.dart: Sale creates native Flutter receipt, persists, prints and shares
+00:00 +16: /workspace/scratch/61db85cbdb30/recovered/IntegrityEnterpriseFlutter/test/workflow_test.dart: Sale creates native Flutter receipt, persists, prints and shares
+00:01 +17: /workspace/scratch/61db85cbdb30/recovered/IntegrityEnterpriseFlutter/test/workflow_test.dart: Sale creates native Flutter receipt, persists, prints and shares
+00:01 +18: /workspace/scratch/61db85cbdb30/recovered/IntegrityEnterpriseFlutter/test/workflow_test.dart: Sale creates native Flutter receipt, persists, prints and shares
+00:01 +19: /workspace/scratch/61db85cbdb30/recovered/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:02 +20: /workspace/scratch/61db85cbdb30/recovered/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:02 +21: /workspace/scratch/61db85cbdb30/recovered/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:03 +22: /workspace/scratch/61db85cbdb30/recovered/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:04 +23: /workspace/scratch/61db85cbdb30/recovered/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:04 +24: /workspace/scratch/61db85cbdb30/recovered/IntegrityEnterpriseFlutter/test/workflow_test.dart: Phone layouts render without overflow and capture overview
+00:05 +25: All tests passed!

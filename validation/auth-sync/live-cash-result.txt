@@ -1,0 +1,1 @@
+18 November 2026: production rollback-only cash acceptance passed; all fixtures rolled back. Checks include idempotent debit/receipt, overspend rejection, isolation, manager receive requirement, private storage RLS, exclusive claims, stale claim fencing, consumption and record retention. Physical Storage deletion tested only by mocked Edge handler, not with real proof photos.

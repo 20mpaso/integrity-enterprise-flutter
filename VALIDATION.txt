@@ -1,0 +1,39 @@
+Integrity Enterprise Flutter 1.3.0+4 — Supabase connectivity test
+Date: 28 October 2026
+
+Implemented
+- More > Live connection test, without login.
+- Separate signal and database channels, peer acknowledgements, generated session identifiers.
+- Server acceptance is distinguished from confirmation by another device.
+- Reconnect/resume handling, channel disposal, duplicate filtering and malformed-payload checks.
+- Saved test counter read/RPC/update-listener, monotonic revision handling and no automatic write retry.
+- Android INTERNET permission; official Supabase Dart SDK pinned to 2.16.5.
+- SQL setup/inspection/cleanup and resume documentation.
+
+Verified
+- Supabase auth settings endpoint reachable; supplied publishable key accepted.
+- REST known products columns accepted; businesses.id accepted with no rows visible to anon.
+- businesses.name rejected as missing; attached report cannot be treated as the exact schema.
+- Two independent Python WebSocket clients: unique signal delivered in 34ms.
+- Two independent official Dart SDK clients: unique signal delivered in 77ms.
+- These probes did not write business records.
+- All 25 tests passed: 17 previous ledger/workflow/layout tests and 8 connectivity-controller/lifecycle/layout tests.
+- Analyzer: no issues.
+- PostgreSQL parser accepted all three SQL scripts and both PL/pgSQL blocks in setup. Parsing is not database execution or semantic validation against the live schema.
+- lib/ledger.dart, lib/storage.dart, native MainActivity.java and original release signing files are byte-identical to v1.2.
+
+Release evidence
+- validation/build-results.txt: release build output.
+- validation/apk-verification.txt: signature, package/version, INTERNET permission, ARM32/ARM64 inclusion and SHA256.
+- validation/supabase: live probe JSON, SQL parsing and a simulated widget screenshot.
+- Build requires a full JDK17, not just a Java runtime; an initial attempt with runtime-only Java was corrected.
+
+Pending user setup and checks
+- 01_connection_test.sql has NOT been executed on the Supabase project. Its table was absent during the live probe.
+- Saved-counter write -> second-client database event -> persisted fresh read has NOT been verified live. Run the setup in SQL Editor, then test the two phones or tool/verify_supabase_live.dart --database.
+- Physical Android installation, mobile networking and resume, native file/print/share behaviour are untested here.
+- Business records remain local; there is no shared financial/stock ledger, account login or multi-user authorization feature in this test release.
+- Full business sync needs the actual schema/RPCs/constraints/membership design, server-authoritative posting, money-unit mapping, idempotency and stock concurrency checks.
+
+Upgrade
+Back up records, then install over the current app without uninstalling or clearing data. Keep the source archive private because it contains the original signing key required for future compatible updates.

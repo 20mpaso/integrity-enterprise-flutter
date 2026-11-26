@@ -1,0 +1,1 @@
+12 November 2026: post-migration advisors reviewed. No new warnings. Existing intentionally closed private tables (RLS/no policies), three checked public membership helper warnings and disabled leaked-password protection notice unchanged. No grants or authentication policies changed by v1.5.1.

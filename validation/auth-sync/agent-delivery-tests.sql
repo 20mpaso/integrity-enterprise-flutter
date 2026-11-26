@@ -1,0 +1,65 @@
+-- Local PostgreSQL fixture only. No live business or customer data.
+reset role;
+update public.business_members set is_active=true;
+update public.profiles set must_change_password=false,is_active=true,full_name=case when id='22222222-2222-4222-8222-222222222222' then 'Cephas Maxwell' when id='44444444-4444-4444-8444-444444444444' then 'Cindy Mary' else full_name end;
+insert into auth.sessions(id,user_id) values('ffffffff-ffff-4fff-8fff-fffffffffff4','44444444-4444-4444-8444-444444444444');
+insert into auth.sessions(id,user_id) values('ffffffff-ffff-4fff-8fff-fffffffffff1','11111111-1111-4111-8111-111111111111');
+insert into public.businesses(id,business_name) values('bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb5','v15 isolated fixture');
+insert into public.business_members(id,business_id,user_id,role) values
+ ('aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa51','bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb5','11111111-1111-4111-8111-111111111111','owner'),
+ ('aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa52','bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb5','22222222-2222-4222-8222-222222222222','sales_agent'),
+ ('aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa53','bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb5','33333333-3333-4333-8333-333333333333','accountant'),
+ ('aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa54','bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb5','44444444-4444-4444-8444-444444444444','sales_agent');
+create function pg_temp.c15(op integer,kind text,payload jsonb) returns jsonb language sql as $$select public.integrity_command('bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb5',('dddddddd-dddd-4ddd-8ddd-'||lpad((5000+op)::text,12,'0'))::uuid,jsonb_build_object('kind',kind,'payload',payload,'created_at','2026-11-09T08:00:00Z'))$$;
+create function pg_temp.s15() returns jsonb language sql as $$select public.integrity_snapshot('bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb5')$$;
+create function pg_temp.login15(n text) returns text language sql as $$select set_config('request.jwt.claims',jsonb_build_object('sub',repeat(n,8)||'-'||repeat(n,4)||'-4'||repeat(n,3)||'-8'||repeat(n,3)||'-'||repeat(n,12),'session_id','ffffffff-ffff-4fff-8fff-fffffffffff'||n)::text,false)$$;
+select pg_temp.login15('1');set role authenticated;
+select pg_temp.c15(1,'product','{"id":"eeeeeeee-eeee-4eee-8eee-eeeeeeeeeee5","name":"v15 Rice","price":1500,"low":2,"revision":0}');
+select pg_temp.c15(2,'event','{"type":"opening","product":"eeeeeeee-eeee-4eee-8eee-eeeeeeeeeee5","qty":100,"unitCost":500}');
+select pg_temp.c15(3,'delivery','{"action":"send","kind":"stock","product":"eeeeeeee-eeee-4eee-8eee-eeeeeeeeeee5","qty":5,"from":"store","to":"aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa52"}');
+select pg_temp.reject($q$select pg_temp.c15(4,'delivery','{"action":"accept","delivery_id":"dddddddd-dddd-4ddd-8ddd-000000005003"}')$q$,'Only the receiving agent');
+select pg_temp.login15('2');
+select pg_temp.assert_true((pg_temp.s15()#>>'{available,eeeeeeee-eeee-4eee-8eee-eeeeeeeeeee5}')::int=0,'incoming stock unavailable before acceptance');
+select pg_temp.assert_true(jsonb_array_length(pg_temp.s15()->'deliveries')=1,'incoming notification');
+select pg_temp.assert_true(not has_table_privilege('authenticated','integrity_private.deliveries','select'),'no direct private delivery access');
+select pg_temp.login15('4');
+select pg_temp.assert_true(jsonb_array_length(pg_temp.s15()->'deliveries')=0,'other agent cannot see unrelated deliveries');
+select pg_temp.reject($q$select pg_temp.c15(4,'delivery','{"action":"accept","delivery_id":"dddddddd-dddd-4ddd-8ddd-000000005003"}')$q$,'Only the receiving agent');
+select pg_temp.login15('2');
+select pg_temp.c15(4,'delivery','{"action":"accept","delivery_id":"dddddddd-dddd-4ddd-8ddd-000000005003"}');
+select pg_temp.c15(4,'delivery','{"action":"accept","delivery_id":"dddddddd-dddd-4ddd-8ddd-000000005003"}');
+select pg_temp.assert_true((pg_temp.s15()#>>'{available,eeeeeeee-eeee-4eee-8eee-eeeeeeeeeee5}')::int=5,'accept and lost-ack retry credit once');
+select pg_temp.reject($q$select pg_temp.c15(5,'delivery','{"action":"accept","delivery_id":"dddddddd-dddd-4ddd-8ddd-000000005003"}')$q$,'already been resolved');
+select pg_temp.reject($q$select pg_temp.c15(5,'event','{"type":"sale","location":"aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa52","account":"bank","lines":[{"product":"eeeeeeee-eeee-4eee-8eee-eeeeeeeeeee5","qty":1,"price":1500,"discount":0}]}')$q$,'phone number and a note');
+select pg_temp.c15(5,'event','{"type":"sale","location":"aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa52","account":"bank","customer":"","phone":"0888123456","note":"Bank confirmed","lines":[{"product":"eeeeeeee-eeee-4eee-8eee-eeeeeeeeeee5","qty":1,"price":1500,"discount":0}]}');
+select pg_temp.assert_true(pg_temp.s15()#>>'{events,2,receipt}'='IE-CM00001','agent initials and five-digit number');
+select pg_temp.assert_true((pg_temp.s15()->>'held_balance')::int=0,'direct bank payment not agent cash');
+select pg_temp.assert_true(pg_temp.s15()::text not like '%"cost"%','all cost fields redacted');
+select pg_temp.c15(6,'delivery','{"action":"send","kind":"stock","product":"eeeeeeee-eeee-4eee-8eee-eeeeeeeeeee5","qty":2,"from":"aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa52","to":"aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa54"}');
+select pg_temp.assert_true((pg_temp.s15()#>>'{available,eeeeeeee-eeee-4eee-8eee-eeeeeeeeeee5}')::int=2,'pending outgoing stock reserved');
+select pg_temp.reject($q$select pg_temp.c15(7,'event','{"type":"sale","location":"aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa52","account":"bank","phone":"265888123456","note":"test","lines":[{"product":"eeeeeeee-eeee-4eee-8eee-eeeeeeeeeee5","qty":3,"price":1500,"discount":0}]}')$q$,'Not enough stock');
+select pg_temp.reject($q$select pg_temp.c15(7,'delivery','{"action":"send","kind":"damage","product":"eeeeeeee-eeee-4eee-8eee-eeeeeeeeeee5","qty":1,"from":"aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa52","to":"aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa54","note":"Broken"}')$q$,'main store');
+select pg_temp.c15(7,'delivery','{"action":"send","kind":"damage","product":"eeeeeeee-eeee-4eee-8eee-eeeeeeeeeee5","qty":1,"from":"aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa52","to":"store","note":"Broken"}');
+select pg_temp.reject($q$select pg_temp.c15(8,'delivery','{"action":"accept","delivery_id":"dddddddd-dddd-4ddd-8ddd-000000005007"}')$q$,'owner or accountant');
+select pg_temp.login15('3');
+select pg_temp.assert_true(jsonb_array_length(pg_temp.s15()->'deliveries')=3,'accountant can review damage notifications');
+select pg_temp.c15(8,'delivery','{"action":"accept","delivery_id":"dddddddd-dddd-4ddd-8ddd-000000005007"}');
+select pg_temp.login15('4');
+select pg_temp.c15(9,'delivery','{"action":"accept","delivery_id":"dddddddd-dddd-4ddd-8ddd-000000005006"}');
+select pg_temp.assert_true((pg_temp.s15()#>>'{available,eeeeeeee-eeee-4eee-8eee-eeeeeeeeeee5}')::int=2,'agent-to-agent acceptance');
+select pg_temp.c15(10,'event','{"type":"sale","location":"aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa54","account":"agent:aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa54","phone":"265888123456","note":"Paid","lines":[{"product":"eeeeeeee-eeee-4eee-8eee-eeeeeeeeeee5","qty":1,"price":1500,"discount":0}]}');
+select pg_temp.assert_true((select e->>'receipt' from jsonb_array_elements(pg_temp.s15()->'events') e where e->>'type'='sale')='IE-CM00002','same-initial agents cannot collide');
+select pg_temp.assert_true((pg_temp.s15()->>'held_balance')::int=1500,'held cash only belongs to this agent');
+select pg_temp.reject($q$select pg_temp.c15(11,'event','{"type":"purchase"}')$q$,'only post their own sales');
+select pg_temp.reject($q$select pg_temp.c15(11,'event','{"type":"sale","location":"aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa54","account":"cash"}')$q$,'allowed payment account');
+select pg_temp.login15('2');
+select pg_temp.assert_true((pg_temp.s15()->>'held_balance')::int=0,'other agent cash hidden');
+select pg_temp.c15(11,'delivery','{"action":"send","kind":"stock","product":"eeeeeeee-eeee-4eee-8eee-eeeeeeeeeee5","qty":1,"from":"aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa52","to":"aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa54"}');
+select pg_temp.login15('4');
+select pg_temp.c15(12,'delivery','{"action":"reject","delivery_id":"dddddddd-dddd-4ddd-8ddd-000000005011","note":"Not delivered"}');
+select pg_temp.login15('2');
+select pg_temp.assert_true((pg_temp.s15()#>>'{available,eeeeeeee-eeee-4eee-8eee-eeeeeeeeeee5}')::int=1,'rejection releases sender reservation');
+select pg_temp.assert_true((select count(*) from jsonb_array_elements(pg_temp.s15()->'events') e where e->>'type'='sale')=1,'only own sales visible');
+reset role;
+select pg_temp.assert_true((select sum(quantity_change) from public.stock_movements where business_id='bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb5')=97,'stock conserved except sales and approved damage');
+select pg_temp.assert_true((select customer_name='' and customer_phone='265888123456' from public.sales where id='dddddddd-dddd-4ddd-8ddd-000000005005'),'customer remains blank and phone normalized');

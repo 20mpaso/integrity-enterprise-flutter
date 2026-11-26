@@ -1,0 +1,11 @@
+PASS write failure never reports a queued sale
+PASS concurrent submissions survive process reconstruction without loss
+PASS lost acknowledgement reuses ID and respects backoff across restart
+PASS disk failure after remote commit safely replays after restart
+PASS wrong user and wrong business cannot flush another outbox
+PASS logout between deliveries prevents subsequent request
+PASS stock conflict persists and blocks dependent transactions
+PASS revoked membership retains pending data and blocks the batch
+PASS corrupt and wrong-scope files fail closed without overwriting
+PASS caller cannot modify saved payload or exposed queue snapshot
+10 outbox recovery tests passed. Backend/phone integration is not covered.

@@ -1,0 +1,9 @@
+{
+  "business": "a1318400-ac21-425b-8890-1d7760f21b02",
+  "users": [
+    "5a63e86f-e23b-4ba2-8495-4faa71b250d0",
+    "541d00d4-4c95-426d-83fe-f025720def20",
+    "e60f6ea6-eb4b-4331-889e-bcc0d7d519bc"
+  ],
+  "rollback_only": true
+}

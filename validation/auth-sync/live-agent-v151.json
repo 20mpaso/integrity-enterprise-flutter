@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-12",
+  "assertions_passed": 12,
+  "result": "passed",
+  "method": "Rollback-only SQL acceptance transaction through live integrity_command and integrity_snapshot under authenticated roles",
+  "test_users_remaining": 0,
+  "test_businesses_remaining": 0,
+  "real_business_records_modified": false,
+  "auth_passwords_modified": false
+}

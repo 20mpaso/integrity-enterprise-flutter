@@ -1,0 +1,4 @@
+Build prerequisites are incomplete:
+ - Flutter SDK 3.47.7: supply --flutter-root or FLUTTER_ROOT.
+ - Full JDK 17 with bin/javac: supply --java-home or JAVA_HOME. A Java runtime is insufficient.
+ - Android SDK: supply --android-sdk or ANDROID_HOME.

@@ -1,0 +1,61 @@
+00:00 +0: loading /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_v151_test.dart
+00:00 +0: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_v151_test.dart: agent expense persists offline, cannot overspend or use another account
+00:00 +1: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_v151_test.dart: agent price cannot be tampered with but valid discounts reduce totals
+00:00 +2: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_v151_test.dart: agent expense form uses own cash and conditional Other detail
+00:01 +3: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_v151_test.dart: agent expense form uses own cash and conditional Other detail
+00:01 +4: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_v151_test.dart: agent expense form uses own cash and conditional Other detail
+00:01 +5: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_v151_test.dart: agent expense form uses own cash and conditional Other detail
+00:01 +6: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_v151_test.dart: agent expense form uses own cash and conditional Other detail
+00:01 +7: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_v151_test.dart: agent expense form uses own cash and conditional Other detail
+00:01 +8: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_v151_test.dart: agent expense form uses own cash and conditional Other detail
+00:01 +9: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_v151_test.dart: agent expense form uses own cash and conditional Other detail
+00:01 +10: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_v151_test.dart: agent expense form uses own cash and conditional Other detail
+00:02 +11: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:02 +12: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:02 +13: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:02 +14: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:02 +15: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:03 +16: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:03 +17: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:03 +18: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:03 +19: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:03 +20: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:03 +21: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:03 +22: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:03 +23: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:03 +24: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:03 +25: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:03 +26: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:03 +27: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:03 +28: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:04 +29: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:04 +30: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:04 +31: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:04 +32: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:04 +33: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:04 +34: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:04 +35: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:04 +36: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:05 +37: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:05 +38: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:05 +39: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:05 +40: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:05 +41: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:05 +42: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:06 +43: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:06 +44: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:06 +45: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:06 +46: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:06 +47: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:06 +48: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:06 +49: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_v15_test.dart: agent sale uses required fields and shares confirmed image to customer phone
+00:07 +50: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_v15_test.dart: agent sale uses required fields and shares confirmed image to customer phone
+00:07 +51: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_v15_test.dart: agent sale uses required fields and shares confirmed image to customer phone
+00:07 +52: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_v15_test.dart: agent sale uses required fields and shares confirmed image to customer phone
+00:08 +53: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/workflow_test.dart: Sale creates native Flutter receipt, persists, prints and shares
+00:10 +54: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/workflow_test.dart: Failed persistence keeps records unchanged and form open
+00:10 +55: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/workflow_test.dart: Report filters and journal search refresh on their pages
+00:10 +56: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/workflow_test.dart: Catalogue setup, stock issue and agent hand-in save correctly
+00:11 +57: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/workflow_test.dart: Refund and v1 backup restore preserve stock and money totals
+00:12 +58: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/workflow_test.dart: Phone layouts render without overflow and capture overview
+00:13 +59: All tests passed!

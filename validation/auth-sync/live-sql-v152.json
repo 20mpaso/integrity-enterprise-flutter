@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-13",
+  "assertions_passed": 23,
+  "method": "Rollback-only live SQL transaction under authenticated roles, with isolated fixtures",
+  "cleanup": "Transaction rolled back; no permanent test data",
+  "real_business_records_modified": false,
+  "remaining_test_users": 0,
+  "remaining_test_businesses": 0,
+  "cleanup_verified": true
+}

@@ -1,0 +1,19 @@
+Running Gradle task 'assembleRelease'...                        
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Could not determine the dependencies of task ':app:copyJniLibsflutterBuildRelease'.
+> Could not create task ':app:compileDebugJavaWithJavac'.
+   > Failed to calculate the value of task ':app:compileDebugJavaWithJavac' property 'javaCompiler'.
+      > Toolchain installation '/usr/lib/jvm/java-17-openjdk-amd64' does not provide the required capabilities: [JAVA_COMPILER]
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 5m 54s
+Running Gradle task 'assembleRelease'...                          354.7s
+Gradle task assembleRelease failed with exit code 1

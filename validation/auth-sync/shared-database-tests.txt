@@ -1,0 +1,1 @@
+Local PostgreSQL fixture: migration and transaction assertions passed. Supabase Auth signatures, concurrent database connections and network delivery require separate integration checks.

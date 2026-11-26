@@ -1,0 +1,11 @@
+(node:8) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS reset Edge success
+PASS reset Edge wrong-owner
+PASS reset Edge expired-session
+PASS reset Edge wrong-password
+PASS reset Edge limited
+PASS reset Edge denied-begin
+PASS reset Edge storage-failure
+PASS reset Edge user-failure
+PASS reset Edge already-completed

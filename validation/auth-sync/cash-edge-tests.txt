@@ -1,0 +1,9 @@
+PASS Edge success
+PASS Edge auth
+PASS Edge claim
+PASS Edge download
+PASS Edge missing
+PASS Edge delete
+PASS Edge stale
+(node:9) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

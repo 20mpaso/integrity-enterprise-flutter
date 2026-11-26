@@ -1,0 +1,1 @@
+pglast parsed 04_auth_sync_preflight.sql: one SELECT. Syntax only; live execution pending.

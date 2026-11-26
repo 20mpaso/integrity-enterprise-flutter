@@ -1,0 +1,2624 @@
+[
+  {
+    "name": "capital",
+    "db": {
+      "version": 1,
+      "seq": 1,
+      "settings": {
+        "name": "Integrity Enterprise",
+        "phone": "",
+        "address": "",
+        "footer": "Thank you for choosing Integrity Enterprise."
+      },
+      "products": [
+        {
+          "id": "p1",
+          "name": "Legacy product",
+          "sku": "LP",
+          "price": 1200,
+          "low": 2
+        },
+        {
+          "id": "p2",
+          "name": "Second",
+          "sku": "S",
+          "price": 2400,
+          "low": 1
+        }
+      ],
+      "agents": [
+        {
+          "id": "a1",
+          "name": "Agent One",
+          "phone": ""
+        }
+      ],
+      "events": [
+        {
+          "type": "capital",
+          "account": "cash",
+          "amount": 1000000,
+          "id": "e1",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.604Z"
+        }
+      ]
+    },
+    "metrics": {
+      "revenue": 0,
+      "cogs": 0,
+      "expenses": 0,
+      "damage": 0,
+      "purchases": 0,
+      "qtySold": 0,
+      "gross": 0,
+      "net": 0
+    },
+    "balances": {
+      "cash": 1000000,
+      "bank": 0,
+      "airtel": 0,
+      "mpamba": 0,
+      "agent:a1": 0
+    },
+    "stock": {
+      "p1": {
+        "store": 0,
+        "a1": 0
+      },
+      "p2": {
+        "store": 0,
+        "a1": 0
+      }
+    },
+    "value": {
+      "p1": 0,
+      "p2": 0
+    },
+    "inventory": 0
+  },
+  {
+    "name": "opening",
+    "db": {
+      "version": 1,
+      "seq": 2,
+      "settings": {
+        "name": "Integrity Enterprise",
+        "phone": "",
+        "address": "",
+        "footer": "Thank you for choosing Integrity Enterprise."
+      },
+      "products": [
+        {
+          "id": "p1",
+          "name": "Legacy product",
+          "sku": "LP",
+          "price": 1200,
+          "low": 2
+        },
+        {
+          "id": "p2",
+          "name": "Second",
+          "sku": "S",
+          "price": 2400,
+          "low": 1
+        }
+      ],
+      "agents": [
+        {
+          "id": "a1",
+          "name": "Agent One",
+          "phone": ""
+        }
+      ],
+      "events": [
+        {
+          "type": "capital",
+          "account": "cash",
+          "amount": 1000000,
+          "id": "e1",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.604Z"
+        },
+        {
+          "type": "opening",
+          "product": "p1",
+          "qty": 10,
+          "unitCost": 301,
+          "total": 3010,
+          "id": "e2",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        }
+      ]
+    },
+    "metrics": {
+      "revenue": 0,
+      "cogs": 0,
+      "expenses": 0,
+      "damage": 0,
+      "purchases": 0,
+      "qtySold": 0,
+      "gross": 0,
+      "net": 0
+    },
+    "balances": {
+      "cash": 1000000,
+      "bank": 0,
+      "airtel": 0,
+      "mpamba": 0,
+      "agent:a1": 0
+    },
+    "stock": {
+      "p1": {
+        "store": 10,
+        "a1": 0
+      },
+      "p2": {
+        "store": 0,
+        "a1": 0
+      }
+    },
+    "value": {
+      "p1": 3010,
+      "p2": 0
+    },
+    "inventory": 3010
+  },
+  {
+    "name": "purchase",
+    "db": {
+      "version": 1,
+      "seq": 3,
+      "settings": {
+        "name": "Integrity Enterprise",
+        "phone": "",
+        "address": "",
+        "footer": "Thank you for choosing Integrity Enterprise."
+      },
+      "products": [
+        {
+          "id": "p1",
+          "name": "Legacy product",
+          "sku": "LP",
+          "price": 1200,
+          "low": 2
+        },
+        {
+          "id": "p2",
+          "name": "Second",
+          "sku": "S",
+          "price": 2400,
+          "low": 1
+        }
+      ],
+      "agents": [
+        {
+          "id": "a1",
+          "name": "Agent One",
+          "phone": ""
+        }
+      ],
+      "events": [
+        {
+          "type": "capital",
+          "account": "cash",
+          "amount": 1000000,
+          "id": "e1",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.604Z"
+        },
+        {
+          "type": "opening",
+          "product": "p1",
+          "qty": 10,
+          "unitCost": 301,
+          "total": 3010,
+          "id": "e2",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "purchase",
+          "account": "cash",
+          "product": "p1",
+          "qty": 7,
+          "unitCost": 503,
+          "total": 3521,
+          "id": "e3",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        }
+      ]
+    },
+    "metrics": {
+      "revenue": 0,
+      "cogs": 0,
+      "expenses": 0,
+      "damage": 0,
+      "purchases": 3521,
+      "qtySold": 0,
+      "gross": 0,
+      "net": 0
+    },
+    "balances": {
+      "cash": 996479,
+      "bank": 0,
+      "airtel": 0,
+      "mpamba": 0,
+      "agent:a1": 0
+    },
+    "stock": {
+      "p1": {
+        "store": 17,
+        "a1": 0
+      },
+      "p2": {
+        "store": 0,
+        "a1": 0
+      }
+    },
+    "value": {
+      "p1": 6531,
+      "p2": 0
+    },
+    "inventory": 6531
+  },
+  {
+    "name": "purchase",
+    "db": {
+      "version": 1,
+      "seq": 4,
+      "settings": {
+        "name": "Integrity Enterprise",
+        "phone": "",
+        "address": "",
+        "footer": "Thank you for choosing Integrity Enterprise."
+      },
+      "products": [
+        {
+          "id": "p1",
+          "name": "Legacy product",
+          "sku": "LP",
+          "price": 1200,
+          "low": 2
+        },
+        {
+          "id": "p2",
+          "name": "Second",
+          "sku": "S",
+          "price": 2400,
+          "low": 1
+        }
+      ],
+      "agents": [
+        {
+          "id": "a1",
+          "name": "Agent One",
+          "phone": ""
+        }
+      ],
+      "events": [
+        {
+          "type": "capital",
+          "account": "cash",
+          "amount": 1000000,
+          "id": "e1",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.604Z"
+        },
+        {
+          "type": "opening",
+          "product": "p1",
+          "qty": 10,
+          "unitCost": 301,
+          "total": 3010,
+          "id": "e2",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "purchase",
+          "account": "cash",
+          "product": "p1",
+          "qty": 7,
+          "unitCost": 503,
+          "total": 3521,
+          "id": "e3",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "purchase",
+          "account": "cash",
+          "product": "p2",
+          "qty": 5,
+          "unitCost": 1100,
+          "total": 5500,
+          "id": "e4",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        }
+      ]
+    },
+    "metrics": {
+      "revenue": 0,
+      "cogs": 0,
+      "expenses": 0,
+      "damage": 0,
+      "purchases": 9021,
+      "qtySold": 0,
+      "gross": 0,
+      "net": 0
+    },
+    "balances": {
+      "cash": 990979,
+      "bank": 0,
+      "airtel": 0,
+      "mpamba": 0,
+      "agent:a1": 0
+    },
+    "stock": {
+      "p1": {
+        "store": 17,
+        "a1": 0
+      },
+      "p2": {
+        "store": 5,
+        "a1": 0
+      }
+    },
+    "value": {
+      "p1": 6531,
+      "p2": 5500
+    },
+    "inventory": 12031
+  },
+  {
+    "name": "stockmove",
+    "db": {
+      "version": 1,
+      "seq": 5,
+      "settings": {
+        "name": "Integrity Enterprise",
+        "phone": "",
+        "address": "",
+        "footer": "Thank you for choosing Integrity Enterprise."
+      },
+      "products": [
+        {
+          "id": "p1",
+          "name": "Legacy product",
+          "sku": "LP",
+          "price": 1200,
+          "low": 2
+        },
+        {
+          "id": "p2",
+          "name": "Second",
+          "sku": "S",
+          "price": 2400,
+          "low": 1
+        }
+      ],
+      "agents": [
+        {
+          "id": "a1",
+          "name": "Agent One",
+          "phone": ""
+        }
+      ],
+      "events": [
+        {
+          "type": "capital",
+          "account": "cash",
+          "amount": 1000000,
+          "id": "e1",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.604Z"
+        },
+        {
+          "type": "opening",
+          "product": "p1",
+          "qty": 10,
+          "unitCost": 301,
+          "total": 3010,
+          "id": "e2",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "purchase",
+          "account": "cash",
+          "product": "p1",
+          "qty": 7,
+          "unitCost": 503,
+          "total": 3521,
+          "id": "e3",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "purchase",
+          "account": "cash",
+          "product": "p2",
+          "qty": 5,
+          "unitCost": 1100,
+          "total": 5500,
+          "id": "e4",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "stockmove",
+          "from": "store",
+          "to": "a1",
+          "product": "p1",
+          "qty": 9,
+          "id": "e5",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        }
+      ]
+    },
+    "metrics": {
+      "revenue": 0,
+      "cogs": 0,
+      "expenses": 0,
+      "damage": 0,
+      "purchases": 9021,
+      "qtySold": 0,
+      "gross": 0,
+      "net": 0
+    },
+    "balances": {
+      "cash": 990979,
+      "bank": 0,
+      "airtel": 0,
+      "mpamba": 0,
+      "agent:a1": 0
+    },
+    "stock": {
+      "p1": {
+        "store": 8,
+        "a1": 9
+      },
+      "p2": {
+        "store": 5,
+        "a1": 0
+      }
+    },
+    "value": {
+      "p1": 6531,
+      "p2": 5500
+    },
+    "inventory": 12031
+  },
+  {
+    "name": "sale",
+    "db": {
+      "version": 1,
+      "seq": 6,
+      "settings": {
+        "name": "Integrity Enterprise",
+        "phone": "",
+        "address": "",
+        "footer": "Thank you for choosing Integrity Enterprise."
+      },
+      "products": [
+        {
+          "id": "p1",
+          "name": "Legacy product",
+          "sku": "LP",
+          "price": 1200,
+          "low": 2
+        },
+        {
+          "id": "p2",
+          "name": "Second",
+          "sku": "S",
+          "price": 2400,
+          "low": 1
+        }
+      ],
+      "agents": [
+        {
+          "id": "a1",
+          "name": "Agent One",
+          "phone": ""
+        }
+      ],
+      "events": [
+        {
+          "type": "capital",
+          "account": "cash",
+          "amount": 1000000,
+          "id": "e1",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.604Z"
+        },
+        {
+          "type": "opening",
+          "product": "p1",
+          "qty": 10,
+          "unitCost": 301,
+          "total": 3010,
+          "id": "e2",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "purchase",
+          "account": "cash",
+          "product": "p1",
+          "qty": 7,
+          "unitCost": 503,
+          "total": 3521,
+          "id": "e3",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "purchase",
+          "account": "cash",
+          "product": "p2",
+          "qty": 5,
+          "unitCost": 1100,
+          "total": 5500,
+          "id": "e4",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "stockmove",
+          "from": "store",
+          "to": "a1",
+          "product": "p1",
+          "qty": 9,
+          "id": "e5",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "sale",
+          "location": "a1",
+          "account": "agent:a1",
+          "customer": "Legacy customer",
+          "lines": [
+            {
+              "product": "p1",
+              "qty": 4,
+              "price": 1200,
+              "discount": 103,
+              "cost": 1537,
+              "name": "Legacy product",
+              "total": 4697
+            }
+          ],
+          "total": 4697,
+          "receipt": "IE-000006",
+          "business": {
+            "name": "Integrity Enterprise",
+            "phone": "",
+            "address": "",
+            "footer": "Thank you for choosing Integrity Enterprise."
+          },
+          "id": "e6",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        }
+      ]
+    },
+    "metrics": {
+      "revenue": 4697,
+      "cogs": 1537,
+      "expenses": 0,
+      "damage": 0,
+      "purchases": 9021,
+      "qtySold": 4,
+      "gross": 3160,
+      "net": 3160
+    },
+    "balances": {
+      "cash": 990979,
+      "bank": 0,
+      "airtel": 0,
+      "mpamba": 0,
+      "agent:a1": 4697
+    },
+    "stock": {
+      "p1": {
+        "store": 8,
+        "a1": 5
+      },
+      "p2": {
+        "store": 5,
+        "a1": 0
+      }
+    },
+    "value": {
+      "p1": 4994,
+      "p2": 5500
+    },
+    "inventory": 10494
+  },
+  {
+    "name": "expense",
+    "db": {
+      "version": 1,
+      "seq": 7,
+      "settings": {
+        "name": "Integrity Enterprise",
+        "phone": "",
+        "address": "",
+        "footer": "Thank you for choosing Integrity Enterprise."
+      },
+      "products": [
+        {
+          "id": "p1",
+          "name": "Legacy product",
+          "sku": "LP",
+          "price": 1200,
+          "low": 2
+        },
+        {
+          "id": "p2",
+          "name": "Second",
+          "sku": "S",
+          "price": 2400,
+          "low": 1
+        }
+      ],
+      "agents": [
+        {
+          "id": "a1",
+          "name": "Agent One",
+          "phone": ""
+        }
+      ],
+      "events": [
+        {
+          "type": "capital",
+          "account": "cash",
+          "amount": 1000000,
+          "id": "e1",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.604Z"
+        },
+        {
+          "type": "opening",
+          "product": "p1",
+          "qty": 10,
+          "unitCost": 301,
+          "total": 3010,
+          "id": "e2",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "purchase",
+          "account": "cash",
+          "product": "p1",
+          "qty": 7,
+          "unitCost": 503,
+          "total": 3521,
+          "id": "e3",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "purchase",
+          "account": "cash",
+          "product": "p2",
+          "qty": 5,
+          "unitCost": 1100,
+          "total": 5500,
+          "id": "e4",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "stockmove",
+          "from": "store",
+          "to": "a1",
+          "product": "p1",
+          "qty": 9,
+          "id": "e5",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "sale",
+          "location": "a1",
+          "account": "agent:a1",
+          "customer": "Legacy customer",
+          "lines": [
+            {
+              "product": "p1",
+              "qty": 4,
+              "price": 1200,
+              "discount": 103,
+              "cost": 1537,
+              "name": "Legacy product",
+              "total": 4697
+            }
+          ],
+          "total": 4697,
+          "receipt": "IE-000006",
+          "business": {
+            "name": "Integrity Enterprise",
+            "phone": "",
+            "address": "",
+            "footer": "Thank you for choosing Integrity Enterprise."
+          },
+          "id": "e6",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "expense",
+          "account": "agent:a1",
+          "amount": 97,
+          "category": "Transport",
+          "agent": "a1",
+          "id": "e7",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        }
+      ]
+    },
+    "metrics": {
+      "revenue": 4697,
+      "cogs": 1537,
+      "expenses": 97,
+      "damage": 0,
+      "purchases": 9021,
+      "qtySold": 4,
+      "gross": 3160,
+      "net": 3063
+    },
+    "balances": {
+      "cash": 990979,
+      "bank": 0,
+      "airtel": 0,
+      "mpamba": 0,
+      "agent:a1": 4600
+    },
+    "stock": {
+      "p1": {
+        "store": 8,
+        "a1": 5
+      },
+      "p2": {
+        "store": 5,
+        "a1": 0
+      }
+    },
+    "value": {
+      "p1": 4994,
+      "p2": 5500
+    },
+    "inventory": 10494
+  },
+  {
+    "name": "transfer",
+    "db": {
+      "version": 1,
+      "seq": 8,
+      "settings": {
+        "name": "Integrity Enterprise",
+        "phone": "",
+        "address": "",
+        "footer": "Thank you for choosing Integrity Enterprise."
+      },
+      "products": [
+        {
+          "id": "p1",
+          "name": "Legacy product",
+          "sku": "LP",
+          "price": 1200,
+          "low": 2
+        },
+        {
+          "id": "p2",
+          "name": "Second",
+          "sku": "S",
+          "price": 2400,
+          "low": 1
+        }
+      ],
+      "agents": [
+        {
+          "id": "a1",
+          "name": "Agent One",
+          "phone": ""
+        }
+      ],
+      "events": [
+        {
+          "type": "capital",
+          "account": "cash",
+          "amount": 1000000,
+          "id": "e1",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.604Z"
+        },
+        {
+          "type": "opening",
+          "product": "p1",
+          "qty": 10,
+          "unitCost": 301,
+          "total": 3010,
+          "id": "e2",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "purchase",
+          "account": "cash",
+          "product": "p1",
+          "qty": 7,
+          "unitCost": 503,
+          "total": 3521,
+          "id": "e3",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "purchase",
+          "account": "cash",
+          "product": "p2",
+          "qty": 5,
+          "unitCost": 1100,
+          "total": 5500,
+          "id": "e4",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "stockmove",
+          "from": "store",
+          "to": "a1",
+          "product": "p1",
+          "qty": 9,
+          "id": "e5",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "sale",
+          "location": "a1",
+          "account": "agent:a1",
+          "customer": "Legacy customer",
+          "lines": [
+            {
+              "product": "p1",
+              "qty": 4,
+              "price": 1200,
+              "discount": 103,
+              "cost": 1537,
+              "name": "Legacy product",
+              "total": 4697
+            }
+          ],
+          "total": 4697,
+          "receipt": "IE-000006",
+          "business": {
+            "name": "Integrity Enterprise",
+            "phone": "",
+            "address": "",
+            "footer": "Thank you for choosing Integrity Enterprise."
+          },
+          "id": "e6",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "expense",
+          "account": "agent:a1",
+          "amount": 97,
+          "category": "Transport",
+          "agent": "a1",
+          "id": "e7",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "transfer",
+          "from": "agent:a1",
+          "to": "bank",
+          "amount": 4600,
+          "id": "e8",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        }
+      ]
+    },
+    "metrics": {
+      "revenue": 4697,
+      "cogs": 1537,
+      "expenses": 97,
+      "damage": 0,
+      "purchases": 9021,
+      "qtySold": 4,
+      "gross": 3160,
+      "net": 3063
+    },
+    "balances": {
+      "cash": 990979,
+      "bank": 4600,
+      "airtel": 0,
+      "mpamba": 0,
+      "agent:a1": 0
+    },
+    "stock": {
+      "p1": {
+        "store": 8,
+        "a1": 5
+      },
+      "p2": {
+        "store": 5,
+        "a1": 0
+      }
+    },
+    "value": {
+      "p1": 4994,
+      "p2": 5500
+    },
+    "inventory": 10494
+  },
+  {
+    "name": "sale",
+    "db": {
+      "version": 1,
+      "seq": 9,
+      "settings": {
+        "name": "Integrity Enterprise",
+        "phone": "",
+        "address": "",
+        "footer": "Thank you for choosing Integrity Enterprise."
+      },
+      "products": [
+        {
+          "id": "p1",
+          "name": "Legacy product",
+          "sku": "LP",
+          "price": 1200,
+          "low": 2
+        },
+        {
+          "id": "p2",
+          "name": "Second",
+          "sku": "S",
+          "price": 2400,
+          "low": 1
+        }
+      ],
+      "agents": [
+        {
+          "id": "a1",
+          "name": "Agent One",
+          "phone": ""
+        }
+      ],
+      "events": [
+        {
+          "type": "capital",
+          "account": "cash",
+          "amount": 1000000,
+          "id": "e1",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.604Z"
+        },
+        {
+          "type": "opening",
+          "product": "p1",
+          "qty": 10,
+          "unitCost": 301,
+          "total": 3010,
+          "id": "e2",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "purchase",
+          "account": "cash",
+          "product": "p1",
+          "qty": 7,
+          "unitCost": 503,
+          "total": 3521,
+          "id": "e3",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "purchase",
+          "account": "cash",
+          "product": "p2",
+          "qty": 5,
+          "unitCost": 1100,
+          "total": 5500,
+          "id": "e4",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "stockmove",
+          "from": "store",
+          "to": "a1",
+          "product": "p1",
+          "qty": 9,
+          "id": "e5",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "sale",
+          "location": "a1",
+          "account": "agent:a1",
+          "customer": "Legacy customer",
+          "lines": [
+            {
+              "product": "p1",
+              "qty": 4,
+              "price": 1200,
+              "discount": 103,
+              "cost": 1537,
+              "name": "Legacy product",
+              "total": 4697
+            }
+          ],
+          "total": 4697,
+          "receipt": "IE-000006",
+          "business": {
+            "name": "Integrity Enterprise",
+            "phone": "",
+            "address": "",
+            "footer": "Thank you for choosing Integrity Enterprise."
+          },
+          "id": "e6",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "expense",
+          "account": "agent:a1",
+          "amount": 97,
+          "category": "Transport",
+          "agent": "a1",
+          "id": "e7",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "transfer",
+          "from": "agent:a1",
+          "to": "bank",
+          "amount": 4600,
+          "id": "e8",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "sale",
+          "location": "store",
+          "account": "airtel",
+          "lines": [
+            {
+              "product": "p1",
+              "qty": 2,
+              "price": 1200,
+              "discount": 1,
+              "cost": 768,
+              "name": "Legacy product",
+              "total": 2399
+            },
+            {
+              "product": "p2",
+              "qty": 3,
+              "price": 2400,
+              "discount": 77,
+              "cost": 3300,
+              "name": "Second",
+              "total": 7123
+            }
+          ],
+          "total": 9522,
+          "receipt": "IE-000009",
+          "business": {
+            "name": "Integrity Enterprise",
+            "phone": "",
+            "address": "",
+            "footer": "Thank you for choosing Integrity Enterprise."
+          },
+          "id": "e9",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.607Z"
+        }
+      ]
+    },
+    "metrics": {
+      "revenue": 14219,
+      "cogs": 5605,
+      "expenses": 97,
+      "damage": 0,
+      "purchases": 9021,
+      "qtySold": 9,
+      "gross": 8614,
+      "net": 8517
+    },
+    "balances": {
+      "cash": 990979,
+      "bank": 4600,
+      "airtel": 9522,
+      "mpamba": 0,
+      "agent:a1": 0
+    },
+    "stock": {
+      "p1": {
+        "store": 6,
+        "a1": 5
+      },
+      "p2": {
+        "store": 2,
+        "a1": 0
+      }
+    },
+    "value": {
+      "p1": 4226,
+      "p2": 2200
+    },
+    "inventory": 6426
+  },
+  {
+    "name": "transfer",
+    "db": {
+      "version": 1,
+      "seq": 10,
+      "settings": {
+        "name": "Integrity Enterprise",
+        "phone": "",
+        "address": "",
+        "footer": "Thank you for choosing Integrity Enterprise."
+      },
+      "products": [
+        {
+          "id": "p1",
+          "name": "Legacy product",
+          "sku": "LP",
+          "price": 1200,
+          "low": 2
+        },
+        {
+          "id": "p2",
+          "name": "Second",
+          "sku": "S",
+          "price": 2400,
+          "low": 1
+        }
+      ],
+      "agents": [
+        {
+          "id": "a1",
+          "name": "Agent One",
+          "phone": ""
+        }
+      ],
+      "events": [
+        {
+          "type": "capital",
+          "account": "cash",
+          "amount": 1000000,
+          "id": "e1",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.604Z"
+        },
+        {
+          "type": "opening",
+          "product": "p1",
+          "qty": 10,
+          "unitCost": 301,
+          "total": 3010,
+          "id": "e2",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "purchase",
+          "account": "cash",
+          "product": "p1",
+          "qty": 7,
+          "unitCost": 503,
+          "total": 3521,
+          "id": "e3",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "purchase",
+          "account": "cash",
+          "product": "p2",
+          "qty": 5,
+          "unitCost": 1100,
+          "total": 5500,
+          "id": "e4",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "stockmove",
+          "from": "store",
+          "to": "a1",
+          "product": "p1",
+          "qty": 9,
+          "id": "e5",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "sale",
+          "location": "a1",
+          "account": "agent:a1",
+          "customer": "Legacy customer",
+          "lines": [
+            {
+              "product": "p1",
+              "qty": 4,
+              "price": 1200,
+              "discount": 103,
+              "cost": 1537,
+              "name": "Legacy product",
+              "total": 4697
+            }
+          ],
+          "total": 4697,
+          "receipt": "IE-000006",
+          "business": {
+            "name": "Integrity Enterprise",
+            "phone": "",
+            "address": "",
+            "footer": "Thank you for choosing Integrity Enterprise."
+          },
+          "id": "e6",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "expense",
+          "account": "agent:a1",
+          "amount": 97,
+          "category": "Transport",
+          "agent": "a1",
+          "id": "e7",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "transfer",
+          "from": "agent:a1",
+          "to": "bank",
+          "amount": 4600,
+          "id": "e8",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "sale",
+          "location": "store",
+          "account": "airtel",
+          "lines": [
+            {
+              "product": "p1",
+              "qty": 2,
+              "price": 1200,
+              "discount": 1,
+              "cost": 768,
+              "name": "Legacy product",
+              "total": 2399
+            },
+            {
+              "product": "p2",
+              "qty": 3,
+              "price": 2400,
+              "discount": 77,
+              "cost": 3300,
+              "name": "Second",
+              "total": 7123
+            }
+          ],
+          "total": 9522,
+          "receipt": "IE-000009",
+          "business": {
+            "name": "Integrity Enterprise",
+            "phone": "",
+            "address": "",
+            "footer": "Thank you for choosing Integrity Enterprise."
+          },
+          "id": "e9",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.607Z"
+        },
+        {
+          "type": "transfer",
+          "from": "airtel",
+          "to": "mpamba",
+          "amount": 1000,
+          "id": "e10",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.607Z"
+        }
+      ]
+    },
+    "metrics": {
+      "revenue": 14219,
+      "cogs": 5605,
+      "expenses": 97,
+      "damage": 0,
+      "purchases": 9021,
+      "qtySold": 9,
+      "gross": 8614,
+      "net": 8517
+    },
+    "balances": {
+      "cash": 990979,
+      "bank": 4600,
+      "airtel": 8522,
+      "mpamba": 1000,
+      "agent:a1": 0
+    },
+    "stock": {
+      "p1": {
+        "store": 6,
+        "a1": 5
+      },
+      "p2": {
+        "store": 2,
+        "a1": 0
+      }
+    },
+    "value": {
+      "p1": 4226,
+      "p2": 2200
+    },
+    "inventory": 6426
+  },
+  {
+    "name": "damage",
+    "db": {
+      "version": 1,
+      "seq": 11,
+      "settings": {
+        "name": "Integrity Enterprise",
+        "phone": "",
+        "address": "",
+        "footer": "Thank you for choosing Integrity Enterprise."
+      },
+      "products": [
+        {
+          "id": "p1",
+          "name": "Legacy product",
+          "sku": "LP",
+          "price": 1200,
+          "low": 2
+        },
+        {
+          "id": "p2",
+          "name": "Second",
+          "sku": "S",
+          "price": 2400,
+          "low": 1
+        }
+      ],
+      "agents": [
+        {
+          "id": "a1",
+          "name": "Agent One",
+          "phone": ""
+        }
+      ],
+      "events": [
+        {
+          "type": "capital",
+          "account": "cash",
+          "amount": 1000000,
+          "id": "e1",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.604Z"
+        },
+        {
+          "type": "opening",
+          "product": "p1",
+          "qty": 10,
+          "unitCost": 301,
+          "total": 3010,
+          "id": "e2",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "purchase",
+          "account": "cash",
+          "product": "p1",
+          "qty": 7,
+          "unitCost": 503,
+          "total": 3521,
+          "id": "e3",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "purchase",
+          "account": "cash",
+          "product": "p2",
+          "qty": 5,
+          "unitCost": 1100,
+          "total": 5500,
+          "id": "e4",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "stockmove",
+          "from": "store",
+          "to": "a1",
+          "product": "p1",
+          "qty": 9,
+          "id": "e5",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "sale",
+          "location": "a1",
+          "account": "agent:a1",
+          "customer": "Legacy customer",
+          "lines": [
+            {
+              "product": "p1",
+              "qty": 4,
+              "price": 1200,
+              "discount": 103,
+              "cost": 1537,
+              "name": "Legacy product",
+              "total": 4697
+            }
+          ],
+          "total": 4697,
+          "receipt": "IE-000006",
+          "business": {
+            "name": "Integrity Enterprise",
+            "phone": "",
+            "address": "",
+            "footer": "Thank you for choosing Integrity Enterprise."
+          },
+          "id": "e6",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "expense",
+          "account": "agent:a1",
+          "amount": 97,
+          "category": "Transport",
+          "agent": "a1",
+          "id": "e7",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "transfer",
+          "from": "agent:a1",
+          "to": "bank",
+          "amount": 4600,
+          "id": "e8",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "sale",
+          "location": "store",
+          "account": "airtel",
+          "lines": [
+            {
+              "product": "p1",
+              "qty": 2,
+              "price": 1200,
+              "discount": 1,
+              "cost": 768,
+              "name": "Legacy product",
+              "total": 2399
+            },
+            {
+              "product": "p2",
+              "qty": 3,
+              "price": 2400,
+              "discount": 77,
+              "cost": 3300,
+              "name": "Second",
+              "total": 7123
+            }
+          ],
+          "total": 9522,
+          "receipt": "IE-000009",
+          "business": {
+            "name": "Integrity Enterprise",
+            "phone": "",
+            "address": "",
+            "footer": "Thank you for choosing Integrity Enterprise."
+          },
+          "id": "e9",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.607Z"
+        },
+        {
+          "type": "transfer",
+          "from": "airtel",
+          "to": "mpamba",
+          "amount": 1000,
+          "id": "e10",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.607Z"
+        },
+        {
+          "type": "damage",
+          "product": "p1",
+          "location": "a1",
+          "qty": 1,
+          "note": "Broken",
+          "cost": 384,
+          "id": "e11",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.607Z"
+        }
+      ]
+    },
+    "metrics": {
+      "revenue": 14219,
+      "cogs": 5605,
+      "expenses": 97,
+      "damage": 384,
+      "purchases": 9021,
+      "qtySold": 9,
+      "gross": 8614,
+      "net": 8133
+    },
+    "balances": {
+      "cash": 990979,
+      "bank": 4600,
+      "airtel": 8522,
+      "mpamba": 1000,
+      "agent:a1": 0
+    },
+    "stock": {
+      "p1": {
+        "store": 6,
+        "a1": 4
+      },
+      "p2": {
+        "store": 2,
+        "a1": 0
+      }
+    },
+    "value": {
+      "p1": 3842,
+      "p2": 2200
+    },
+    "inventory": 6042
+  },
+  {
+    "name": "refund",
+    "db": {
+      "version": 1,
+      "seq": 12,
+      "settings": {
+        "name": "Integrity Enterprise",
+        "phone": "",
+        "address": "",
+        "footer": "Thank you for choosing Integrity Enterprise."
+      },
+      "products": [
+        {
+          "id": "p1",
+          "name": "Legacy product",
+          "sku": "LP",
+          "price": 1200,
+          "low": 2
+        },
+        {
+          "id": "p2",
+          "name": "Second",
+          "sku": "S",
+          "price": 2400,
+          "low": 1
+        }
+      ],
+      "agents": [
+        {
+          "id": "a1",
+          "name": "Agent One",
+          "phone": ""
+        }
+      ],
+      "events": [
+        {
+          "type": "capital",
+          "account": "cash",
+          "amount": 1000000,
+          "id": "e1",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.604Z"
+        },
+        {
+          "type": "opening",
+          "product": "p1",
+          "qty": 10,
+          "unitCost": 301,
+          "total": 3010,
+          "id": "e2",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "purchase",
+          "account": "cash",
+          "product": "p1",
+          "qty": 7,
+          "unitCost": 503,
+          "total": 3521,
+          "id": "e3",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "purchase",
+          "account": "cash",
+          "product": "p2",
+          "qty": 5,
+          "unitCost": 1100,
+          "total": 5500,
+          "id": "e4",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "stockmove",
+          "from": "store",
+          "to": "a1",
+          "product": "p1",
+          "qty": 9,
+          "id": "e5",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "sale",
+          "location": "a1",
+          "account": "agent:a1",
+          "customer": "Legacy customer",
+          "lines": [
+            {
+              "product": "p1",
+              "qty": 4,
+              "price": 1200,
+              "discount": 103,
+              "cost": 1537,
+              "name": "Legacy product",
+              "total": 4697
+            }
+          ],
+          "total": 4697,
+          "receipt": "IE-000006",
+          "business": {
+            "name": "Integrity Enterprise",
+            "phone": "",
+            "address": "",
+            "footer": "Thank you for choosing Integrity Enterprise."
+          },
+          "id": "e6",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "expense",
+          "account": "agent:a1",
+          "amount": 97,
+          "category": "Transport",
+          "agent": "a1",
+          "id": "e7",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "transfer",
+          "from": "agent:a1",
+          "to": "bank",
+          "amount": 4600,
+          "id": "e8",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "sale",
+          "location": "store",
+          "account": "airtel",
+          "lines": [
+            {
+              "product": "p1",
+              "qty": 2,
+              "price": 1200,
+              "discount": 1,
+              "cost": 768,
+              "name": "Legacy product",
+              "total": 2399
+            },
+            {
+              "product": "p2",
+              "qty": 3,
+              "price": 2400,
+              "discount": 77,
+              "cost": 3300,
+              "name": "Second",
+              "total": 7123
+            }
+          ],
+          "total": 9522,
+          "receipt": "IE-000009",
+          "business": {
+            "name": "Integrity Enterprise",
+            "phone": "",
+            "address": "",
+            "footer": "Thank you for choosing Integrity Enterprise."
+          },
+          "id": "e9",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.607Z"
+        },
+        {
+          "type": "transfer",
+          "from": "airtel",
+          "to": "mpamba",
+          "amount": 1000,
+          "id": "e10",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.607Z"
+        },
+        {
+          "type": "damage",
+          "product": "p1",
+          "location": "a1",
+          "qty": 1,
+          "note": "Broken",
+          "cost": 384,
+          "id": "e11",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.607Z"
+        },
+        {
+          "type": "refund",
+          "sale": "e6",
+          "location": "store",
+          "account": "cash",
+          "note": "Returned after hand-in",
+          "total": 4697,
+          "lines": [
+            {
+              "product": "p1",
+              "qty": 4,
+              "price": 1200,
+              "discount": 103,
+              "cost": 1537,
+              "name": "Legacy product",
+              "total": 4697
+            }
+          ],
+          "originalReceipt": "IE-000006",
+          "agent": "a1",
+          "id": "e12",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.607Z"
+        }
+      ]
+    },
+    "metrics": {
+      "revenue": 9522,
+      "cogs": 4068,
+      "expenses": 97,
+      "damage": 384,
+      "purchases": 9021,
+      "qtySold": 5,
+      "gross": 5454,
+      "net": 4973
+    },
+    "balances": {
+      "cash": 986282,
+      "bank": 4600,
+      "airtel": 8522,
+      "mpamba": 1000,
+      "agent:a1": 0
+    },
+    "stock": {
+      "p1": {
+        "store": 10,
+        "a1": 4
+      },
+      "p2": {
+        "store": 2,
+        "a1": 0
+      }
+    },
+    "value": {
+      "p1": 5379,
+      "p2": 2200
+    },
+    "inventory": 7579
+  },
+  {
+    "name": "withdrawal",
+    "db": {
+      "version": 1,
+      "seq": 13,
+      "settings": {
+        "name": "Integrity Enterprise",
+        "phone": "",
+        "address": "",
+        "footer": "Thank you for choosing Integrity Enterprise."
+      },
+      "products": [
+        {
+          "id": "p1",
+          "name": "Legacy product",
+          "sku": "LP",
+          "price": 1200,
+          "low": 2
+        },
+        {
+          "id": "p2",
+          "name": "Second",
+          "sku": "S",
+          "price": 2400,
+          "low": 1
+        }
+      ],
+      "agents": [
+        {
+          "id": "a1",
+          "name": "Agent One",
+          "phone": ""
+        }
+      ],
+      "events": [
+        {
+          "type": "capital",
+          "account": "cash",
+          "amount": 1000000,
+          "id": "e1",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.604Z"
+        },
+        {
+          "type": "opening",
+          "product": "p1",
+          "qty": 10,
+          "unitCost": 301,
+          "total": 3010,
+          "id": "e2",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "purchase",
+          "account": "cash",
+          "product": "p1",
+          "qty": 7,
+          "unitCost": 503,
+          "total": 3521,
+          "id": "e3",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "purchase",
+          "account": "cash",
+          "product": "p2",
+          "qty": 5,
+          "unitCost": 1100,
+          "total": 5500,
+          "id": "e4",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "stockmove",
+          "from": "store",
+          "to": "a1",
+          "product": "p1",
+          "qty": 9,
+          "id": "e5",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "sale",
+          "location": "a1",
+          "account": "agent:a1",
+          "customer": "Legacy customer",
+          "lines": [
+            {
+              "product": "p1",
+              "qty": 4,
+              "price": 1200,
+              "discount": 103,
+              "cost": 1537,
+              "name": "Legacy product",
+              "total": 4697
+            }
+          ],
+          "total": 4697,
+          "receipt": "IE-000006",
+          "business": {
+            "name": "Integrity Enterprise",
+            "phone": "",
+            "address": "",
+            "footer": "Thank you for choosing Integrity Enterprise."
+          },
+          "id": "e6",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "expense",
+          "account": "agent:a1",
+          "amount": 97,
+          "category": "Transport",
+          "agent": "a1",
+          "id": "e7",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "transfer",
+          "from": "agent:a1",
+          "to": "bank",
+          "amount": 4600,
+          "id": "e8",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "sale",
+          "location": "store",
+          "account": "airtel",
+          "lines": [
+            {
+              "product": "p1",
+              "qty": 2,
+              "price": 1200,
+              "discount": 1,
+              "cost": 768,
+              "name": "Legacy product",
+              "total": 2399
+            },
+            {
+              "product": "p2",
+              "qty": 3,
+              "price": 2400,
+              "discount": 77,
+              "cost": 3300,
+              "name": "Second",
+              "total": 7123
+            }
+          ],
+          "total": 9522,
+          "receipt": "IE-000009",
+          "business": {
+            "name": "Integrity Enterprise",
+            "phone": "",
+            "address": "",
+            "footer": "Thank you for choosing Integrity Enterprise."
+          },
+          "id": "e9",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.607Z"
+        },
+        {
+          "type": "transfer",
+          "from": "airtel",
+          "to": "mpamba",
+          "amount": 1000,
+          "id": "e10",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.607Z"
+        },
+        {
+          "type": "damage",
+          "product": "p1",
+          "location": "a1",
+          "qty": 1,
+          "note": "Broken",
+          "cost": 384,
+          "id": "e11",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.607Z"
+        },
+        {
+          "type": "refund",
+          "sale": "e6",
+          "location": "store",
+          "account": "cash",
+          "note": "Returned after hand-in",
+          "total": 4697,
+          "lines": [
+            {
+              "product": "p1",
+              "qty": 4,
+              "price": 1200,
+              "discount": 103,
+              "cost": 1537,
+              "name": "Legacy product",
+              "total": 4697
+            }
+          ],
+          "originalReceipt": "IE-000006",
+          "agent": "a1",
+          "id": "e12",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.607Z"
+        },
+        {
+          "type": "withdrawal",
+          "account": "bank",
+          "amount": 100,
+          "id": "e13",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.608Z"
+        }
+      ]
+    },
+    "metrics": {
+      "revenue": 9522,
+      "cogs": 4068,
+      "expenses": 97,
+      "damage": 384,
+      "purchases": 9021,
+      "qtySold": 5,
+      "gross": 5454,
+      "net": 4973
+    },
+    "balances": {
+      "cash": 986282,
+      "bank": 4500,
+      "airtel": 8522,
+      "mpamba": 1000,
+      "agent:a1": 0
+    },
+    "stock": {
+      "p1": {
+        "store": 10,
+        "a1": 4
+      },
+      "p2": {
+        "store": 2,
+        "a1": 0
+      }
+    },
+    "value": {
+      "p1": 5379,
+      "p2": 2200
+    },
+    "inventory": 7579
+  },
+  {
+    "name": "void",
+    "db": {
+      "version": 1,
+      "seq": 13,
+      "settings": {
+        "name": "Integrity Enterprise",
+        "phone": "",
+        "address": "",
+        "footer": "Thank you for choosing Integrity Enterprise."
+      },
+      "products": [
+        {
+          "id": "p1",
+          "name": "Legacy product",
+          "sku": "LP",
+          "price": 1200,
+          "low": 2
+        },
+        {
+          "id": "p2",
+          "name": "Second",
+          "sku": "S",
+          "price": 2400,
+          "low": 1
+        }
+      ],
+      "agents": [
+        {
+          "id": "a1",
+          "name": "Agent One",
+          "phone": ""
+        }
+      ],
+      "events": [
+        {
+          "type": "capital",
+          "account": "cash",
+          "amount": 1000000,
+          "id": "e1",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.604Z"
+        },
+        {
+          "type": "opening",
+          "product": "p1",
+          "qty": 10,
+          "unitCost": 301,
+          "total": 3010,
+          "id": "e2",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "purchase",
+          "account": "cash",
+          "product": "p1",
+          "qty": 7,
+          "unitCost": 503,
+          "total": 3521,
+          "id": "e3",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "purchase",
+          "account": "cash",
+          "product": "p2",
+          "qty": 5,
+          "unitCost": 1100,
+          "total": 5500,
+          "id": "e4",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "stockmove",
+          "from": "store",
+          "to": "a1",
+          "product": "p1",
+          "qty": 9,
+          "id": "e5",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "sale",
+          "location": "a1",
+          "account": "agent:a1",
+          "customer": "Legacy customer",
+          "lines": [
+            {
+              "product": "p1",
+              "qty": 4,
+              "price": 1200,
+              "discount": 103,
+              "cost": 1537,
+              "name": "Legacy product",
+              "total": 4697
+            }
+          ],
+          "total": 4697,
+          "receipt": "IE-000006",
+          "business": {
+            "name": "Integrity Enterprise",
+            "phone": "",
+            "address": "",
+            "footer": "Thank you for choosing Integrity Enterprise."
+          },
+          "id": "e6",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "expense",
+          "account": "agent:a1",
+          "amount": 97,
+          "category": "Transport",
+          "agent": "a1",
+          "id": "e7",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "transfer",
+          "from": "agent:a1",
+          "to": "bank",
+          "amount": 4600,
+          "id": "e8",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "sale",
+          "location": "store",
+          "account": "airtel",
+          "lines": [
+            {
+              "product": "p1",
+              "qty": 2,
+              "price": 1200,
+              "discount": 1,
+              "cost": 768,
+              "name": "Legacy product",
+              "total": 2399
+            },
+            {
+              "product": "p2",
+              "qty": 3,
+              "price": 2400,
+              "discount": 77,
+              "cost": 3300,
+              "name": "Second",
+              "total": 7123
+            }
+          ],
+          "total": 9522,
+          "receipt": "IE-000009",
+          "business": {
+            "name": "Integrity Enterprise",
+            "phone": "",
+            "address": "",
+            "footer": "Thank you for choosing Integrity Enterprise."
+          },
+          "id": "e9",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.607Z"
+        },
+        {
+          "type": "transfer",
+          "from": "airtel",
+          "to": "mpamba",
+          "amount": 1000,
+          "id": "e10",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.607Z"
+        },
+        {
+          "type": "damage",
+          "product": "p1",
+          "location": "a1",
+          "qty": 1,
+          "note": "Broken",
+          "cost": 384,
+          "id": "e11",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.607Z"
+        },
+        {
+          "type": "refund",
+          "sale": "e6",
+          "location": "store",
+          "account": "cash",
+          "note": "Returned after hand-in",
+          "total": 4697,
+          "lines": [
+            {
+              "product": "p1",
+              "qty": 4,
+              "price": 1200,
+              "discount": 103,
+              "cost": 1537,
+              "name": "Legacy product",
+              "total": 4697
+            }
+          ],
+          "originalReceipt": "IE-000006",
+          "agent": "a1",
+          "id": "e12",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.607Z"
+        },
+        {
+          "type": "withdrawal",
+          "account": "bank",
+          "amount": 100,
+          "id": "e13",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.608Z",
+          "voided": true,
+          "voidReason": "Correction"
+        }
+      ]
+    },
+    "metrics": {
+      "revenue": 9522,
+      "cogs": 4068,
+      "expenses": 97,
+      "damage": 384,
+      "purchases": 9021,
+      "qtySold": 5,
+      "gross": 5454,
+      "net": 4973
+    },
+    "balances": {
+      "cash": 986282,
+      "bank": 4600,
+      "airtel": 8522,
+      "mpamba": 1000,
+      "agent:a1": 0
+    },
+    "stock": {
+      "p1": {
+        "store": 10,
+        "a1": 4
+      },
+      "p2": {
+        "store": 2,
+        "a1": 0
+      }
+    },
+    "value": {
+      "p1": 5379,
+      "p2": 2200
+    },
+    "inventory": 7579
+  },
+  {
+    "name": "renamed",
+    "db": {
+      "version": 1,
+      "seq": 13,
+      "settings": {
+        "name": "New business name",
+        "phone": "",
+        "address": "",
+        "footer": "Thank you for choosing Integrity Enterprise."
+      },
+      "products": [
+        {
+          "id": "p1",
+          "name": "New product name",
+          "sku": "LP",
+          "price": 1200,
+          "low": 2
+        },
+        {
+          "id": "p2",
+          "name": "Second",
+          "sku": "S",
+          "price": 2400,
+          "low": 1
+        }
+      ],
+      "agents": [
+        {
+          "id": "a1",
+          "name": "Agent One",
+          "phone": ""
+        }
+      ],
+      "events": [
+        {
+          "type": "capital",
+          "account": "cash",
+          "amount": 1000000,
+          "id": "e1",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.604Z"
+        },
+        {
+          "type": "opening",
+          "product": "p1",
+          "qty": 10,
+          "unitCost": 301,
+          "total": 3010,
+          "id": "e2",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "purchase",
+          "account": "cash",
+          "product": "p1",
+          "qty": 7,
+          "unitCost": 503,
+          "total": 3521,
+          "id": "e3",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "purchase",
+          "account": "cash",
+          "product": "p2",
+          "qty": 5,
+          "unitCost": 1100,
+          "total": 5500,
+          "id": "e4",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.605Z"
+        },
+        {
+          "type": "stockmove",
+          "from": "store",
+          "to": "a1",
+          "product": "p1",
+          "qty": 9,
+          "id": "e5",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "sale",
+          "location": "a1",
+          "account": "agent:a1",
+          "customer": "Legacy customer",
+          "lines": [
+            {
+              "product": "p1",
+              "qty": 4,
+              "price": 1200,
+              "discount": 103,
+              "cost": 1537,
+              "name": "Legacy product",
+              "total": 4697
+            }
+          ],
+          "total": 4697,
+          "receipt": "IE-000006",
+          "business": {
+            "name": "Integrity Enterprise",
+            "phone": "",
+            "address": "",
+            "footer": "Thank you for choosing Integrity Enterprise."
+          },
+          "id": "e6",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "expense",
+          "account": "agent:a1",
+          "amount": 97,
+          "category": "Transport",
+          "agent": "a1",
+          "id": "e7",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "transfer",
+          "from": "agent:a1",
+          "to": "bank",
+          "amount": 4600,
+          "id": "e8",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.606Z"
+        },
+        {
+          "type": "sale",
+          "location": "store",
+          "account": "airtel",
+          "lines": [
+            {
+              "product": "p1",
+              "qty": 2,
+              "price": 1200,
+              "discount": 1,
+              "cost": 768,
+              "name": "Legacy product",
+              "total": 2399
+            },
+            {
+              "product": "p2",
+              "qty": 3,
+              "price": 2400,
+              "discount": 77,
+              "cost": 3300,
+              "name": "Second",
+              "total": 7123
+            }
+          ],
+          "total": 9522,
+          "receipt": "IE-000009",
+          "business": {
+            "name": "Integrity Enterprise",
+            "phone": "",
+            "address": "",
+            "footer": "Thank you for choosing Integrity Enterprise."
+          },
+          "id": "e9",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.607Z"
+        },
+        {
+          "type": "transfer",
+          "from": "airtel",
+          "to": "mpamba",
+          "amount": 1000,
+          "id": "e10",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.607Z"
+        },
+        {
+          "type": "damage",
+          "product": "p1",
+          "location": "a1",
+          "qty": 1,
+          "note": "Broken",
+          "cost": 384,
+          "id": "e11",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.607Z"
+        },
+        {
+          "type": "refund",
+          "sale": "e6",
+          "location": "store",
+          "account": "cash",
+          "note": "Returned after hand-in",
+          "total": 4697,
+          "lines": [
+            {
+              "product": "p1",
+              "qty": 4,
+              "price": 1200,
+              "discount": 103,
+              "cost": 1537,
+              "name": "Legacy product",
+              "total": 4697
+            }
+          ],
+          "originalReceipt": "IE-000006",
+          "agent": "a1",
+          "id": "e12",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.607Z"
+        },
+        {
+          "type": "withdrawal",
+          "account": "bank",
+          "amount": 100,
+          "id": "e13",
+          "date": "2026-10-23",
+          "at": "2026-10-23T13:48:46.608Z",
+          "voided": true,
+          "voidReason": "Correction"
+        }
+      ]
+    },
+    "metrics": {
+      "revenue": 9522,
+      "cogs": 4068,
+      "expenses": 97,
+      "damage": 384,
+      "purchases": 9021,
+      "qtySold": 5,
+      "gross": 5454,
+      "net": 4973
+    },
+    "balances": {
+      "cash": 986282,
+      "bank": 4600,
+      "airtel": 8522,
+      "mpamba": 1000,
+      "agent:a1": 0
+    },
+    "stock": {
+      "p1": {
+        "store": 10,
+        "a1": 4
+      },
+      "p2": {
+        "store": 2,
+        "a1": 0
+      }
+    },
+    "value": {
+      "p1": 5379,
+      "p2": 2200
+    },
+    "inventory": 7579
+  }
+]

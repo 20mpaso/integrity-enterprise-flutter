@@ -1,0 +1,16 @@
+{
+  "package": "mw.integrity.business",
+  "version": "1.7.0",
+  "version_code": 12,
+  "bytes": 38074277,
+  "sha256": "884fba7e0062503d5d34f9ce8971cf06a65592388799ad014472f6b8833e7a03",
+  "min_sdk": 26,
+  "target_sdk": 36,
+  "abis": [
+    "arm64-v8a",
+    "armeabi-v7a"
+  ],
+  "original_signer_verified": true,
+  "backup_disabled": true,
+  "debuggable": false
+}

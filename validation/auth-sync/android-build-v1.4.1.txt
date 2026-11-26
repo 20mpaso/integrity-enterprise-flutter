@@ -1,0 +1,4 @@
+Flutter release APK built successfully on 2026-11-05.
+Gradle assembleRelease: 373.3 seconds.
+ARM32+ARM64. Original signer verified by build helper and independent verify_apk.py.
+See apk-release.json and apk-verification-v1.4.1.txt for package, version, hash and flags.

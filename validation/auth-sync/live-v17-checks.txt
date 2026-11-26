@@ -1,0 +1,1 @@
+Notification poll rejects invalid credential with no data. Reset Edge GET rejects with 405. No reset POST or destructive live test was performed. Database inspection confirmed reset_jobs=0 and reset_epoch=0 after deployment.

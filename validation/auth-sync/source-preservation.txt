@@ -1,0 +1,1 @@
+Original v1.3 runtime, dependencies, Android files, assets, tests and signing material preserved byte-for-byte. Only existing README.md and CONTINUE_HERE.md changed; all implementation additions are new files.

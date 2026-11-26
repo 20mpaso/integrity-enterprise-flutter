@@ -1,0 +1,10 @@
+{
+  "business": "9b660bd2-fe23-40b0-9bd9-73fb41c6e9e8",
+  "users": [
+    "b3ed6eb5-304e-4ffd-8eb6-4c9b90d32562",
+    "d4630610-b664-493d-9e5c-97aac7117fe5",
+    "28533b49-2c38-4cc6-a30d-7a996469173c",
+    "cf055104-6bc5-4dd3-8a10-daccb6ae61e0"
+  ],
+  "rollback_only": true
+}

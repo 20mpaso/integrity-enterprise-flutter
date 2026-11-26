@@ -1,0 +1,374 @@
+# INTEGRITY ENTERPRISE — DEVELOPMENT INSTRUCTIONS FOR CHATGPT WORK
+
+## Project Objective
+
+Continue developing the existing **Integrity Enterprise Flutter v1.3** business management application by integrating it with our existing Supabase PostgreSQL database.
+
+The immediate priorities are:
+
+1. Implement secure username-and-password authentication.
+2. Implement role-based access for Administrator, Accountant and Sales Agent.
+3. Allow the Administrator to create and manage other users inside the Flutter application.
+4. Connect the existing business modules to Supabase.
+5. Ensure changes made by one authorised user are reflected on other devices.
+6. Preserve the existing Flutter interface and application functionality.
+
+**Do not rebuild the application from scratch. Do not introduce advanced features unnecessarily.**
+
+## 1. Existing Project and Backend
+
+The Flutter source code is provided as:
+
+`Integrity-Enterprise-Flutter-v1.3-Source(1).zip`
+
+The Supabase project URL is:
+
+`https://jpyudgybisrpojbatxuz.supabase.co`
+
+Use the existing Supabase publishable key from the project's API settings. Never place the service-role key or any secret key in Flutter.
+
+The application currently uses local storage for business data and has previously included Supabase connectivity testing.
+
+The agent must inspect the actual project files, identify the existing data models, services, screens and dependencies, and preserve the current design.
+
+## 2. Existing Database Structure
+
+The database has already been developed in Supabase.
+
+Important tables include:
+
+- `businesses` — business details; the business name column is `business_name`, not `name`.
+- `profiles` — user profiles with `id`, `full_name`, `phone`, `is_active`, `username`, `created_at` and `updated_at`.
+- `business_members` — user-to-business membership with `id`, `business_id`, `user_id`, `role`, `is_active` and `created_at`.
+- `product_categories`
+- `products`
+- `stock_movements`
+- `suppliers`
+- `purchases`
+- `purchase_items`
+- `sales`
+- `sale_items`
+- `sale_payments`
+- `supplier_payments`
+- `expense_categories`
+- `expenses`
+- `financial_accounts`
+- `financial_transactions`
+- `account_transfers`
+
+Other functions, tables and reporting views may exist from earlier development.
+
+**Important:** These are references from previous development, not a verified live schema export. Inspect `information_schema`, constraints, foreign keys, indexes, RLS policies, triggers and existing functions before writing integration code.
+
+Do not assume that previously proposed SQL was executed successfully.
+
+## 3. Authentication Requirements
+
+Use Supabase Authentication for password verification and session management.
+
+The existing Administrator account has:
+
+- Username: `pmpaso`
+- Role: `owner`
+- User profile: already created
+- Business membership: reported as assigned
+
+Verify that the user exists in `auth.users`, that the profile ID matches the authentication user ID, and that the membership is active.
+
+The application must display a **Username** field, not an email field, on its login screen.
+
+Supabase's standard password login uses email and password. Implement a secure username-based authentication mechanism without exposing authentication email addresses through publicly readable database queries.
+
+A suitable approach is a Supabase Edge Function that accepts username and password, resolves the username server-side, and performs authentication securely. The implementation must be compatible with Supabase Auth's session and refresh-token lifecycle, and must avoid exposing administrator credentials or secret keys to Flutter.
+
+Apply rate limiting, generic login error messages and appropriate account-status checks.
+
+Do not create a separate password table. Do not store passwords in `profiles`, `business_members` or Flutter local storage.
+
+## 4. User Roles and Permissions
+
+The application must support three roles:
+
+### Administrator — `owner`
+
+The Administrator has full access to:
+
+- Dashboard
+- Products and inventory
+- Purchases
+- Sales
+- Expenses
+- Financial accounts
+- Reports
+- User management
+- Business settings
+
+The Administrator can create, edit, activate and deactivate Accountant and Sales Agent accounts.
+
+### Accountant — `accountant`
+
+The Accountant can access:
+
+- Financial dashboard
+- Purchases
+- Sales records
+- Expenses
+- Financial accounts
+- Financial reports
+- Stock information as required
+
+The Accountant cannot create Administrators, change user roles or manage security settings.
+
+### Sales Agent — `sales_agent`
+
+The Sales Agent can:
+
+- View available products and selling prices
+- Record sales
+- View their own sales history
+- View their own sales performance
+
+Sales Agents must not access confidential financial information, supplier costs, business-wide profit reports or other agents' private records unless explicitly authorised.
+
+**Important:** Enforce permissions in Supabase RLS and trusted server-side operations, not only through Flutter navigation or hidden buttons.
+
+Use the existing `business_members.role` field. Do not create a duplicate `user_roles` table unless schema inspection reveals a genuine need.
+
+## 5. Administrator User Management
+
+Build a simple User Management screen accessible only to Administrators.
+
+It should support:
+
+- Create new user
+- Enter full name
+- Enter unique username
+- Enter email address
+- Enter phone number, if available
+- Assign Accountant or Sales Agent role
+- Activate or deactivate account
+- View existing users
+- Update user details
+- Initiate password reset
+
+Use Supabase Auth Admin APIs only from a trusted backend or Edge Function, never directly from Flutter with a privileged key.
+
+The preferred approach is to invite users or provision accounts through a secure backend workflow, allowing users to establish their own passwords.
+
+When creating a user, ensure that the following are correctly linked:
+
+1. `auth.users.id`
+2. `profiles.id`
+3. `business_members.user_id`
+4. `business_members.business_id`
+
+Avoid duplicate usernames and duplicate business memberships.
+
+Use case-insensitive username uniqueness.
+
+Only authorised Administrators may create accounts or assign roles. Validate the Administrator's current active membership on the server for every privileged operation.
+
+Ensure users cannot promote themselves by editing their own membership or profile.
+
+## 6. Business Data Isolation
+
+Every business record should be associated with its correct `business_id`, wherever applicable.
+
+The Flutter app must derive the active business from the authenticated user's valid membership, not trust an arbitrary business ID supplied by the user.
+
+Ensure:
+
+- Users can only access businesses they belong to.
+- Deactivated users cannot access business data.
+- Sales Agents can only perform permitted sales operations.
+- Accountants have appropriate financial access.
+- Administrators can manage the authorised business.
+- RLS policies protect all relevant tables.
+
+Review existing policies before creating new ones. Avoid broad public SELECT, INSERT, UPDATE or DELETE permissions.
+
+## 7. Supabase Data Integration
+
+The existing Flutter application currently contains locally stored business data.
+
+Connect the existing modules to Supabase incrementally, beginning with:
+
+1. Authentication and user management.
+2. Products and product categories.
+3. Stock quantities and purchases.
+4. Sales and sale items.
+5. Expenses.
+6. Financial accounts and transactions.
+7. Dashboard and reports.
+
+For each module:
+
+- Inspect the existing Flutter data model.
+- Compare it with the actual Supabase schema.
+- Create or adapt a repository/service layer.
+- Implement reading from Supabase.
+- Implement authorised create, update and delete operations where appropriate.
+- Handle loading states and errors.
+- Verify data using two different devices or sessions.
+- Avoid breaking the existing interface.
+
+Do not create duplicate tables or rename existing columns without a justified migration.
+
+## 8. Synchronisation Requirements
+
+The application must support multiple authorised users accessing the same online business database.
+
+For example:
+
+When a Sales Agent records a sale, the Administrator and Accountant should see the updated sales information after refreshing, and preferably automatically while their applications are open.
+
+Use Supabase as the authoritative source of shared business data.
+
+Implement:
+
+- Reliable online database reads and writes.
+- Refresh after successful changes.
+- Realtime subscriptions where useful.
+- Correct cleanup of subscriptions.
+- Loading and connection-error indicators.
+- Prevention of duplicate submissions.
+- Appropriate retry behaviour.
+
+For version 1.0, **online-first synchronisation is sufficient**.
+
+Do not implement complex offline bidirectional synchronisation yet.
+
+If existing local data is retained, clearly distinguish cached or historical local records from confirmed Supabase records. Do not silently merge or upload old local records without checking duplicates and ownership.
+
+## 9. Stock and Sales Integrity
+
+When recording a sale:
+
+- Confirm the selected products exist.
+- Verify the quantities.
+- Calculate the sale total.
+- Record the sale and sale items.
+- Reduce available stock.
+- Record the responsible Sales Agent.
+- Ensure all related operations succeed or fail together.
+
+Stock deductions and related database writes should use an appropriate atomic database operation.
+
+Do not rely on Flutter alone to prevent overselling or duplicate sales.
+
+Reuse existing database functions if they are correct and secure. Do not create new complicated functions unnecessarily.
+
+## 10. Financial Data Integrity
+
+Support the existing account types:
+
+- Cash
+- Bank
+- Airtel Money
+- Mpamba
+
+Use Malawi Kwacha (MWK) as the default currency where appropriate.
+
+Ensure that sales receipts, purchases, expenses and account transactions update the correct financial records.
+
+Prevent duplicate financial postings and unauthorised changes.
+
+Do not expose sensitive financial records to Sales Agents.
+
+Use the simplest safe implementation consistent with the existing database.
+
+## 11. Preserve and Improve the Flutter UI
+
+Retain the existing Flutter v1.3 interface and its navigation.
+
+Do not replace the current design with a basic default Material template.
+
+Improve only where necessary, especially:
+
+- Login screen
+- User management screen
+- Role-based navigation
+- Loading indicators
+- Form validation
+- Error handling
+- Logout
+- Session restoration
+
+The application should remain clean, professional and easy to use.
+
+## 12. Testing Requirements
+
+Test the following scenarios:
+
+**Authentication**
+- Administrator login succeeds.
+- Incorrect password fails.
+- Unknown username fails without revealing whether an account exists.
+- Deactivated user is denied business access.
+- Logout works.
+- Session restoration works.
+
+**User Management**
+- Administrator can create an Accountant.
+- Administrator can create a Sales Agent.
+- Duplicate usernames are rejected.
+- Accountant cannot create users.
+- Sales Agent cannot change roles.
+- Deactivated users lose access.
+
+**Data Synchronisation**
+- Product created on Device A appears on Device B.
+- Product updates are reflected correctly.
+- Sale recorded by Sales Agent appears in Administrator reports.
+- Stock decreases correctly.
+- Expenses appear in Accountant reports.
+- Duplicate submissions do not produce duplicate sales or payments.
+
+**Security**
+- Users cannot access another business's data.
+- Users cannot bypass permissions by directly calling Supabase.
+- Secret API keys are never included in the Flutter build.
+
+## 13. Deliverables
+
+Provide:
+
+1. Updated Flutter source code.
+2. A working username-and-password login.
+3. Administrator, Accountant and Sales Agent role-based access.
+4. Administrator user-management functionality.
+5. Supabase integration for the essential modules.
+6. Necessary SQL migrations or Edge Functions, if required.
+7. Setup instructions for Windows and Supabase.
+8. Testing instructions and test results.
+9. A summary of files modified and database changes made.
+
+Preserve the existing application and provide a ZIP containing the updated source code.
+
+Keep the project runnable at each development stage.
+
+## 14. Development Priorities
+
+Follow this order:
+
+**Milestone 1:** Administrator login and logout.
+
+**Milestone 2:** Administrator creates Accountant and Sales Agent users.
+
+**Milestone 3:** Role-based dashboard and access control.
+
+**Milestone 4:** Products and stock connected to Supabase.
+
+**Milestone 5:** Sales connected to Supabase with correct stock deduction.
+
+**Milestone 6:** Expenses and financial accounts connected.
+
+**Milestone 7:** Dashboard and reports using online data.
+
+**Milestone 8:** Multi-device synchronisation testing.
+
+Complete and test each milestone before proceeding.
+
+Avoid advanced transaction reversal systems, elaborate audit workflows, forecasting, complex approvals or full offline synchronisation in this initial version.
+
+**The primary objective is a functional, secure and professional Integrity Enterprise application that multiple users can operate using the same Supabase database.**

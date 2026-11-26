@@ -1,0 +1,16 @@
+{
+  "candidate": "1.4.0-rc.1+5",
+  "migration_file": "supabase/migrations/20261101043745_integrity_shared_operations.sql",
+  "migration_sha256": "3c3dec804c7b7225302a6bb00595185fe56d20c05b107fc23a6235e23e3384d7",
+  "flutter_tests": 39,
+  "dart_analyzer": "No issues found",
+  "edge_typescript": "passed with pinned supabase-js 2.118.0",
+  "local_database": "PostgreSQL17.5 fixture migration, transaction/RLS, cross-period refund and damage/profit assertions passed",
+  "live_shared_migration": "applied after explicit user approval; remote version20261101043745",
+  "apk": "built and verified; see apk-release.json",
+  "checkpoint_packaging": "fixed tool/build exclusion; required-file guard and archive inspection passed",
+  "build_helper": "full release build and original signing identity verified",
+  "live_verification": "columns, RLS, grants, invoker views, Realtime, anonymous HTTP401 and missing-session denials passed; no real business transactions created",
+  "multi_user_simulations": "8 users reconnect with lost acknowledgements;12 users compete for10 stock units",
+  "physical_multi_device_test": "pending on at least5 devices; no two-phone cap"
+}

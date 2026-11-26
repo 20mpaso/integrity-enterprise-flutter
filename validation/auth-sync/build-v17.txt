@@ -1,0 +1,14 @@
+Build prerequisites found.
+Resolving dependencies...
+Downloading packages...
+  meta 1.18.3 (1.19.0 available)
+  vector_math 2.4.0 (2.4.3 available)
+Got dependencies!
+2 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Running Gradle task 'assembleRelease'...                        
+Font asset "MaterialIcons-Regular.otf" was tree-shaken, reducing it from 1645184 to 11812 bytes (99.3% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+Running Gradle task 'assembleRelease'...                           49.3s
+✓ Built build/app/outputs/flutter-apk/app-release.apk (38.1MB)
+APK signature matches the original app: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/build/app/outputs/flutter-apk/app-release.apk
+Candidate only: database activation is complete; multiple-device acceptance remains required.

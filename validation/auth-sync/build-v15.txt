@@ -1,0 +1,12 @@
+Build prerequisites found.
+Resolving dependencies...
+Downloading packages...
+  meta 1.18.3 (1.19.0 available)
+  vector_math 2.4.0 (2.4.3 available)
+Got dependencies!
+2 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Running Gradle task 'assembleRelease'...                           82.6s
+✓ Built build/app/outputs/flutter-apk/app-release.apk (35.2MB)
+APK signature matches the original app: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/build/app/outputs/flutter-apk/app-release.apk
+Candidate only: database activation is complete; multiple-device acceptance remains required.

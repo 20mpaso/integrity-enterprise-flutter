@@ -1,0 +1,18 @@
+-- Run after v1.5 fixtures and v1.5.1 migration, local only.
+select pg_temp.login15('4');set role authenticated;
+select pg_temp.reject($q$select pg_temp.c15(51,'event','{"type":"sale","location":"aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa54","account":"agent:aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa54","phone":"265888123456","meeting_place":"","lines":[{"product":"eeeeeeee-eeee-4eee-8eee-eeeeeeeeeee5","qty":1,"price":1500,"discount":200}]}')$q$,'meeting place');
+select pg_temp.reject($q$select pg_temp.c15(51,'event','{"type":"sale","location":"aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa54","account":"agent:aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa54","phone":"265888123456","meeting_place":"Bata shop","lines":[{"product":"eeeeeeee-eeee-4eee-8eee-eeeeeeeeeee5","qty":1,"price":1000,"discount":0}]}')$q$,'Selling price changed');
+select pg_temp.reject($q$select pg_temp.c15(51,'event','{"type":"sale","location":"aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa54","account":"agent:aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa54","phone":"265888123456","meeting_place":"Bata shop","lines":[{"product":"eeeeeeee-eeee-4eee-8eee-eeeeeeeeeee5","qty":1,"price":1500,"discount":1600}]}')$q$,'Discount exceeds');
+select pg_temp.c15(51,'event','{"type":"sale","location":"aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa54","account":"agent:aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa54","phone":"265888123456","meeting_place":"Bata shop","note":"","lines":[{"product":"eeeeeeee-eeee-4eee-8eee-eeeeeeeeeee5","qty":1,"price":1500,"discount":200}]}');
+select pg_temp.assert_true((pg_temp.s15()->>'held_balance')::int=2800,'discounted sale credited net amount and optional note accepted');
+select pg_temp.reject($q$select pg_temp.c15(52,'event','{"type":"expense","agent":"aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa54","account":"cash","category":"Lunch","amount":300}')$q$,'own held cash');
+select pg_temp.reject($q$select pg_temp.c15(52,'event','{"type":"expense","agent":"aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa52","account":"agent:aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa52","category":"Lunch","amount":300}')$q$,'own held cash');
+select pg_temp.reject($q$select pg_temp.c15(52,'event','{"type":"expense","agent":"aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa54","account":"agent:aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa54","category":"Other","expense_detail":"","amount":300}')$q$,'Specify the expense');
+select pg_temp.reject($q$select pg_temp.c15(52,'event','{"type":"expense","agent":"aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa54","account":"agent:aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa54","category":"Transport","amount":3000}')$q$,'Insufficient funds');
+select pg_temp.c15(52,'event','{"type":"expense","agent":"aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa54","account":"agent:aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa54","category":"Other","expense_detail":"Bicycle repair","note":"","amount":300}');
+select pg_temp.c15(52,'event','{"type":"expense","agent":"aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa54","account":"agent:aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa54","category":"Other","expense_detail":"Bicycle repair","note":"","amount":300}');
+select pg_temp.assert_true((pg_temp.s15()->>'held_balance')::int=2500,'expense deducted exactly once');
+select pg_temp.login15('2');select pg_temp.assert_true(not exists(select 1 from jsonb_array_elements(pg_temp.s15()->'events') e where e->>'id'='dddddddd-dddd-4ddd-8ddd-000000005052'),'another agent cannot see the expense');
+reset role;
+select pg_temp.assert_true((select meeting_place='Bata shop' and notes='' and discount=2 from public.sales where id='dddddddd-dddd-4ddd-8ddd-000000005051'),'normalized sale meeting and discount stored');
+select pg_temp.assert_true((select description='Bicycle repair' and payment_method='cash' from public.expenses where id='dddddddd-dddd-4ddd-8ddd-000000005052'),'expense details persisted as cash');

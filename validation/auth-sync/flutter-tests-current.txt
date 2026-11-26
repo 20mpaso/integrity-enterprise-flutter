@@ -1,0 +1,42 @@
+00:00 +0: loading /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart
+00:00 +0: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: (setUpAll)
+00:00 +0: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:01 +1: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:01 +2: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:01 +3: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:01 +4: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:01 +5: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:01 +6: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:01 +7: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:03 +8: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:03 +9: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:03 +10: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:03 +11: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:03 +12: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:05 +13: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:06 +14: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:06 +15: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:06 +16: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:07 +17: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:07 +18: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:07 +19: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:07 +20: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:07 +21: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:07 +22: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:07 +23: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:08 +24: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:08 +25: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:08 +26: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:08 +27: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:08 +28: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:08 +29: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:10 +30: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:10 +31: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:10 +32: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:11 +33: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:11 +34: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:12 +35: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:13 +36: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/workflow_test.dart: Catalogue setup, stock issue and agent hand-in save correctly
+00:14 +37: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/workflow_test.dart: Refund and v1 backup restore preserve stock and money totals
+00:17 +38: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/workflow_test.dart: Phone layouts render without overflow and capture overview
+00:19 +39: All tests passed!

@@ -1,0 +1,556 @@
+{
+  "project": "jpyudgybisrpojbatxuz",
+  "migration_version": "20261101043745",
+  "migration_name": "integrity_shared_operations",
+  "approved_by_user": "Yes i approve",
+  "migration_sha256": "3c3dec804c7b7225302a6bb00595185fe56d20c05b107fc23a6235e23e3384d7",
+  "activation": {
+    "success": true
+  },
+  "columns": [
+    {
+      "table_name": "sale_items",
+      "column_name": "exact_cost",
+      "data_type": "numeric"
+    },
+    {
+      "table_name": "businesses",
+      "column_name": "sync_revision",
+      "data_type": "bigint"
+    },
+    {
+      "table_name": "products",
+      "column_name": "sync_revision",
+      "data_type": "bigint"
+    },
+    {
+      "table_name": "stock_movements",
+      "column_name": "custodian_member_id",
+      "data_type": "uuid"
+    },
+    {
+      "table_name": "stock_movements",
+      "column_name": "exact_cost",
+      "data_type": "numeric"
+    },
+    {
+      "table_name": "stock_movements",
+      "column_name": "operation_id",
+      "data_type": "uuid"
+    },
+    {
+      "table_name": "financial_transactions",
+      "column_name": "operation_id",
+      "data_type": "uuid"
+    },
+    {
+      "table_name": "businesses",
+      "column_name": "receipt_footer",
+      "data_type": "text"
+    }
+  ],
+  "permissions": [
+    {
+      "schema": "integrity_private",
+      "name": "account",
+      "arguments": "b uuid, code text",
+      "security_definer": true,
+      "anon_execute": false,
+      "authenticated_execute": false,
+      "proconfig": [
+        "search_path=\"\""
+      ]
+    },
+    {
+      "schema": "integrity_private",
+      "name": "allocate_cost",
+      "arguments": "b uuid, p uuid, q bigint",
+      "security_definer": true,
+      "anon_execute": false,
+      "authenticated_execute": false,
+      "proconfig": [
+        "search_path=\"\""
+      ]
+    },
+    {
+      "schema": "integrity_private",
+      "name": "catalog",
+      "arguments": "p_business uuid",
+      "security_definer": true,
+      "anon_execute": false,
+      "authenticated_execute": true,
+      "proconfig": [
+        "search_path=\"\""
+      ]
+    },
+    {
+      "schema": "integrity_private",
+      "name": "command",
+      "arguments": "b uuid, op uuid, body jsonb",
+      "security_definer": true,
+      "anon_execute": false,
+      "authenticated_execute": true,
+      "proconfig": [
+        "search_path=\"\""
+      ]
+    },
+    {
+      "schema": "integrity_private",
+      "name": "location",
+      "arguments": "b uuid, loc text",
+      "security_definer": true,
+      "anon_execute": false,
+      "authenticated_execute": false,
+      "proconfig": [
+        "search_path=\"\""
+      ]
+    },
+    {
+      "schema": "integrity_private",
+      "name": "member",
+      "arguments": "b uuid",
+      "security_definer": true,
+      "anon_execute": false,
+      "authenticated_execute": false,
+      "proconfig": [
+        "search_path=\"\""
+      ]
+    },
+    {
+      "schema": "integrity_private",
+      "name": "money_entry",
+      "arguments": "b uuid, op uuid, code text, n bigint, typ text",
+      "security_definer": true,
+      "anon_execute": false,
+      "authenticated_execute": false,
+      "proconfig": [
+        "search_path=\"\""
+      ]
+    },
+    {
+      "schema": "integrity_private",
+      "name": "snapshot",
+      "arguments": "b uuid",
+      "security_definer": true,
+      "anon_execute": false,
+      "authenticated_execute": true,
+      "proconfig": [
+        "search_path=\"\""
+      ]
+    },
+    {
+      "schema": "integrity_private",
+      "name": "stock_entry",
+      "arguments": "b uuid, op uuid, p uuid, loc text, q bigint, c bigint, typ text",
+      "security_definer": true,
+      "anon_execute": false,
+      "authenticated_execute": false,
+      "proconfig": [
+        "search_path=\"\""
+      ]
+    },
+    {
+      "schema": "integrity_private",
+      "name": "whole",
+      "arguments": "v jsonb, minimum bigint",
+      "security_definer": false,
+      "anon_execute": false,
+      "authenticated_execute": false,
+      "proconfig": [
+        "search_path=\"\""
+      ]
+    },
+    {
+      "schema": "public",
+      "name": "complete_sale",
+      "arguments": "p_sale_id uuid, p_operation_key uuid",
+      "security_definer": true,
+      "anon_execute": false,
+      "authenticated_execute": false,
+      "proconfig": [
+        "search_path=\"\""
+      ]
+    },
+    {
+      "schema": "public",
+      "name": "integrity_command",
+      "arguments": "p_business_id uuid, p_operation_id uuid, p_body jsonb",
+      "security_definer": false,
+      "anon_execute": false,
+      "authenticated_execute": true,
+      "proconfig": [
+        "search_path=\"\""
+      ]
+    },
+    {
+      "schema": "public",
+      "name": "integrity_snapshot",
+      "arguments": "p_business_id uuid",
+      "security_definer": false,
+      "anon_execute": false,
+      "authenticated_execute": true,
+      "proconfig": [
+        "search_path=\"\""
+      ]
+    },
+    {
+      "schema": "public",
+      "name": "post_account_transfer",
+      "arguments": "p_business_id uuid, p_source_account_id uuid, p_destination_account_id uuid, p_amount numeric, p_received_amount numeric, p_operation_key uuid, p_description text",
+      "security_definer": true,
+      "anon_execute": false,
+      "authenticated_execute": false,
+      "proconfig": [
+        "search_path=\"\""
+      ]
+    },
+    {
+      "schema": "public",
+      "name": "post_business_expense",
+      "arguments": "p_business_id uuid, p_category_id uuid, p_account_id uuid, p_amount numeric, p_description text, p_operation_key uuid, p_expense_date date",
+      "security_definer": true,
+      "anon_execute": false,
+      "authenticated_execute": false,
+      "proconfig": [
+        "search_path=\"\""
+      ]
+    },
+    {
+      "schema": "public",
+      "name": "post_sale_payment",
+      "arguments": "p_sale_id uuid, p_account_id uuid, p_amount numeric, p_operation_key uuid, p_transaction_reference text",
+      "security_definer": true,
+      "anon_execute": false,
+      "authenticated_execute": false,
+      "proconfig": [
+        "search_path=\"\""
+      ]
+    },
+    {
+      "schema": "public",
+      "name": "post_supplier_payment",
+      "arguments": "p_purchase_id uuid, p_account_id uuid, p_amount numeric, p_operation_key uuid, p_transaction_reference text",
+      "security_definer": true,
+      "anon_execute": false,
+      "authenticated_execute": false,
+      "proconfig": [
+        "search_path=\"\""
+      ]
+    }
+  ],
+  "security": [
+    {
+      "verification": {
+        "policies": [
+          {
+            "name": "Members can view business memberships",
+            "roles": [
+              "authenticated"
+            ],
+            "table": "business_members",
+            "using": "(has_business_role(business_id, ARRAY['owner'::text, 'admin'::text, 'accountant'::text]) OR ((user_id = ( SELECT auth.uid() AS uid)) AND is_business_member(business_id)))",
+            "command": "SELECT"
+          },
+          {
+            "name": "Users can view their own operations",
+            "roles": [
+              "authenticated"
+            ],
+            "table": "transaction_operations",
+            "using": "has_business_role(business_id, ARRAY['owner'::text, 'admin'::text, 'accountant'::text])",
+            "command": "SELECT"
+          }
+        ],
+        "relations": [
+          {
+            "rls": true,
+            "kind": "r",
+            "name": "businesses",
+            "options": null
+          },
+          {
+            "rls": true,
+            "kind": "r",
+            "name": "profiles",
+            "options": null
+          },
+          {
+            "rls": true,
+            "kind": "r",
+            "name": "business_members",
+            "options": null
+          },
+          {
+            "rls": true,
+            "kind": "r",
+            "name": "product_categories",
+            "options": null
+          },
+          {
+            "rls": true,
+            "kind": "r",
+            "name": "products",
+            "options": null
+          },
+          {
+            "rls": true,
+            "kind": "r",
+            "name": "suppliers",
+            "options": null
+          },
+          {
+            "rls": true,
+            "kind": "r",
+            "name": "stock_movements",
+            "options": null
+          },
+          {
+            "rls": true,
+            "kind": "r",
+            "name": "purchases",
+            "options": null
+          },
+          {
+            "rls": true,
+            "kind": "r",
+            "name": "purchase_items",
+            "options": null
+          },
+          {
+            "rls": true,
+            "kind": "r",
+            "name": "supplier_payments",
+            "options": null
+          },
+          {
+            "rls": true,
+            "kind": "r",
+            "name": "sales",
+            "options": null
+          },
+          {
+            "rls": true,
+            "kind": "r",
+            "name": "financial_accounts",
+            "options": null
+          },
+          {
+            "rls": true,
+            "kind": "r",
+            "name": "financial_transactions",
+            "options": null
+          },
+          {
+            "rls": true,
+            "kind": "r",
+            "name": "sale_payments",
+            "options": null
+          },
+          {
+            "rls": true,
+            "kind": "r",
+            "name": "expense_categories",
+            "options": null
+          },
+          {
+            "rls": true,
+            "kind": "r",
+            "name": "expenses",
+            "options": null
+          },
+          {
+            "rls": true,
+            "kind": "r",
+            "name": "account_transfers",
+            "options": null
+          },
+          {
+            "rls": false,
+            "kind": "v",
+            "name": "daily_sales_report",
+            "options": [
+              "security_invoker=true"
+            ]
+          },
+          {
+            "rls": false,
+            "kind": "v",
+            "name": "sales_agent_performance",
+            "options": [
+              "security_invoker=true"
+            ]
+          },
+          {
+            "rls": false,
+            "kind": "v",
+            "name": "monthly_sales_report",
+            "options": [
+              "security_invoker=true"
+            ]
+          },
+          {
+            "rls": false,
+            "kind": "v",
+            "name": "monthly_expense_report",
+            "options": [
+              "security_invoker=true"
+            ]
+          },
+          {
+            "rls": true,
+            "kind": "r",
+            "name": "financial_audit_logs",
+            "options": null
+          },
+          {
+            "rls": true,
+            "kind": "r",
+            "name": "transaction_reversals",
+            "options": null
+          },
+          {
+            "rls": true,
+            "kind": "r",
+            "name": "transaction_operations",
+            "options": null
+          },
+          {
+            "rls": false,
+            "kind": "v",
+            "name": "business_profit_summary",
+            "options": [
+              "security_invoker=true"
+            ]
+          },
+          {
+            "rls": true,
+            "kind": "r",
+            "name": "sale_items",
+            "options": null
+          }
+        ]
+      }
+    }
+  ],
+  "record_counts": [
+    {
+      "stock_movements": 0,
+      "financial_transactions": 0,
+      "sales": 0,
+      "purchases": 0,
+      "expenses": 0,
+      "operations": 0
+    }
+  ],
+  "session_denial": [
+    {
+      "result": "PASS authenticated role without valid user/session is denied by both sync functions"
+    }
+  ],
+  "advisors": {
+    "result": {
+      "lints": [
+        {
+          "name": "rls_enabled_no_policy",
+          "title": "RLS Enabled No Policy",
+          "level": "INFO",
+          "facing": "EXTERNAL",
+          "categories": [
+            "SECURITY"
+          ],
+          "description": "Detects cases where row level security (RLS) has been enabled on a table but no RLS policies have been created.",
+          "remediation": "https://supabase.com/docs/guides/database/database-linter?lint=0008_rls_enabled_no_policy",
+          "count": 2,
+          "findings": [
+            {
+              "detail": "Table \\`integrity_private.login_limits\\` has RLS enabled, but no policies exist",
+              "metadata": {
+                "name": "login_limits",
+                "type": "table",
+                "schema": "integrity_private"
+              },
+              "observed_at": "2026-11-01T04:38:55.228Z"
+            },
+            {
+              "detail": "Table \\`public.financial_audit_logs\\` has RLS enabled, but no policies exist",
+              "metadata": {
+                "name": "financial_audit_logs",
+                "type": "table",
+                "schema": "public"
+              },
+              "observed_at": "2026-11-01T04:38:55.228Z"
+            }
+          ]
+        },
+        {
+          "name": "authenticated_security_definer_function_executable",
+          "title": "Signed-In Users Can Execute SECURITY DEFINER Function",
+          "level": "WARN",
+          "facing": "EXTERNAL",
+          "categories": [
+            "SECURITY"
+          ],
+          "description": "Detects `SECURITY DEFINER` functions that are callable by signed-in users. Revoke `EXECUTE`, switch the function to `SECURITY INVOKER`, or move it out of your exposed API schema if signed-in users should not call it.",
+          "remediation": "https://supabase.com/docs/guides/database/database-linter?lint=0029_authenticated_security_definer_function_executable",
+          "count": 3,
+          "findings": [
+            {
+              "detail": "Function `public.get_my_business_member_id(p_business_id uuid)` can be executed by the `authenticated` role as a `SECURITY DEFINER` function via `/rest/v1/rpc/get_my_business_member_id`. Revoke `EXECUTE` or switch it to `SECURITY INVOKER` if that is not intentional.",
+              "metadata": {
+                "name": "get_my_business_member_id",
+                "schema": "public",
+                "language": "sql",
+                "arguments": "p_business_id uuid",
+                "security_definer": true
+              },
+              "observed_at": "2026-11-01T04:38:55.228Z"
+            },
+            {
+              "detail": "Function `public.has_business_role(p_business_id uuid, p_allowed_roles text[])` can be executed by the `authenticated` role as a `SECURITY DEFINER` function via `/rest/v1/rpc/has_business_role`. Revoke `EXECUTE` or switch it to `SECURITY INVOKER` if that is not intentional.",
+              "metadata": {
+                "name": "has_business_role",
+                "schema": "public",
+                "language": "sql",
+                "arguments": "p_business_id uuid, p_allowed_roles text[]",
+                "security_definer": true
+              },
+              "observed_at": "2026-11-01T04:38:55.228Z"
+            },
+            {
+              "detail": "Function `public.is_business_member(p_business_id uuid)` can be executed by the `authenticated` role as a `SECURITY DEFINER` function via `/rest/v1/rpc/is_business_member`. Revoke `EXECUTE` or switch it to `SECURITY INVOKER` if that is not intentional.",
+              "metadata": {
+                "name": "is_business_member",
+                "schema": "public",
+                "language": "sql",
+                "arguments": "p_business_id uuid",
+                "security_definer": true
+              },
+              "observed_at": "2026-11-01T04:38:55.228Z"
+            }
+          ]
+        },
+        {
+          "name": "auth_leaked_password_protection",
+          "title": "Leaked Password Protection Disabled",
+          "level": "WARN",
+          "facing": "EXTERNAL",
+          "categories": [
+            "SECURITY"
+          ],
+          "description": "Leaked password protection is currently disabled.",
+          "remediation": "https://supabase.com/docs/guides/auth/password-security#password-strength-and-leaked-password-protection",
+          "count": 1,
+          "findings": [
+            {
+              "detail": "Supabase Auth prevents the use of compromised passwords by checking against HaveIBeenPwned.org. Enable this feature to enhance security.",
+              "metadata": {
+                "type": "auth",
+                "entity": "Auth"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

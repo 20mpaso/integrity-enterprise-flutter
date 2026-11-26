@@ -1,0 +1,52 @@
+00:00 +0: loading /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_ui_test.dart
+00:00 +0: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/cloud_auth_test.dart: password is never persisted; disk failure prevents ready login
+00:00 +1: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_ui_test.dart: sales agent screen displays own quantities and no finance controls
+00:00 +2: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_ui_test.dart: sales agent screen displays own quantities and no finance controls
+00:00 +3: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_ui_test.dart: sales agent screen displays own quantities and no finance controls
+00:00 +4: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_ui_test.dart: sales agent screen displays own quantities and no finance controls
+00:00 +5: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_ui_test.dart: sales agent screen displays own quantities and no finance controls
+00:00 +6: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_ui_test.dart: sales agent screen displays own quantities and no finance controls
+00:00 +7: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_ui_test.dart: sales agent screen displays own quantities and no finance controls
+00:00 +8: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_ui_test.dart: sales agent screen displays own quantities and no finance controls
+00:00 +9: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_ui_test.dart: sales agent screen displays own quantities and no finance controls
+00:00 +10: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_ui_test.dart: sales agent screen displays own quantities and no finance controls
+00:00 +11: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_ui_test.dart: sales agent screen displays own quantities and no finance controls
+00:00 +12: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_ui_test.dart: sales agent screen displays own quantities and no finance controls
+00:00 +13: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_ui_test.dart: sales agent screen displays own quantities and no finance controls
+00:00 +14: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_ui_test.dart: sales agent screen displays own quantities and no finance controls
+00:00 +15: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_ui_test.dart: sales agent screen displays own quantities and no finance controls
+00:01 +16: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_ui_test.dart: sales agent screen displays own quantities and no finance controls
+00:01 +17: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_ui_test.dart: sales agent screen displays own quantities and no finance controls
+00:01 +18: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_ui_test.dart: sales agent screen displays own quantities and no finance controls
+00:01 +19: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_ui_test.dart: sales agent screen displays own quantities and no finance controls
+00:01 +20: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_ui_test.dart: sales agent screen displays own quantities and no finance controls
+00:01 +21: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_ui_test.dart: sales agent screen displays own quantities and no finance controls
+00:01 +22: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/cloud_auth_test.dart: first-login password confirmation enters business without another login
+00:01 +23: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:02 +24: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:03 +25: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:03 +26: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:03 +27: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:04 +28: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:04 +29: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:04 +30: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:04 +31: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:04 +32: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:04 +33: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:04 +34: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:04 +35: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:04 +36: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:04 +37: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:04 +38: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:05 +39: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:05 +40: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:05 +41: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:05 +42: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:06 +43: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:07 +44: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:07 +45: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/design_test.dart: Designed screens render at phone widths and larger text
+00:08 +46: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/agent_v15_test.dart: agent sale uses required fields and shares confirmed image to customer phone
+00:08 +47: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/workflow_test.dart: Catalogue setup, stock issue and agent hand-in save correctly
+00:09 +48: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/workflow_test.dart: Refund and v1 backup restore preserve stock and money totals
+00:09 +49: /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/workflow_test.dart: Phone layouts render without overflow and capture overview
+00:10 +50: All tests passed!

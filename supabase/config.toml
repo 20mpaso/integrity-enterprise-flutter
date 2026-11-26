@@ -1,0 +1,4 @@
+project_id = "integrity-enterprise"
+[functions.integrity-account]
+# Login verifies credentials; other actions verify the JWT and active Auth session.
+verify_jwt = false

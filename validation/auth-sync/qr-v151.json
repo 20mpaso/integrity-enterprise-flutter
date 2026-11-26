@@ -1,0 +1,52 @@
+[
+  {
+    "image": "receipt-long-1.png",
+    "decoded": "IE|long-receipt|IE-CM00023",
+    "passed": true
+  },
+  {
+    "image": "receipt-long-2.png",
+    "decoded": "IE|long-receipt|IE-CM00023",
+    "passed": true
+  },
+  {
+    "image": "receipt-long-3.png",
+    "decoded": "IE|long-receipt|IE-CM00023",
+    "passed": true
+  },
+  {
+    "image": "receipt-long-4.png",
+    "decoded": "IE|long-receipt|IE-CM00023",
+    "passed": true
+  },
+  {
+    "image": "receipt-long-5.png",
+    "decoded": "IE|long-receipt|IE-CM00023",
+    "passed": true
+  },
+  {
+    "image": "receipt-long-6.png",
+    "decoded": "IE|long-receipt|IE-CM00023",
+    "passed": true
+  },
+  {
+    "image": "receipt-long-7.png",
+    "decoded": "IE|long-receipt|IE-CM00023",
+    "passed": true
+  },
+  {
+    "image": "receipt-long-8.png",
+    "decoded": "IE|long-receipt|IE-CM00023",
+    "passed": true
+  },
+  {
+    "image": "receipt-long-9.png",
+    "decoded": "IE|long-receipt|IE-CM00023",
+    "passed": true
+  },
+  {
+    "image": "receipt-sample.png",
+    "decoded": "IE|8fc5e755-d1de-47f0-9c5d-f9199c045e64|IE-CM00023",
+    "passed": true
+  }
+]

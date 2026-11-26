@@ -1,0 +1,17 @@
+[
+  {
+    "path": "/rest/v1/businesses?select=id,name&limit=1",
+    "status": 400,
+    "body": "{\"code\":\"42703\",\"details\":null,\"hint\":null,\"message\":\"column businesses.name does not exist\"}"
+  },
+  {
+    "path": "/rest/v1/products?select=id,business_id,purchase_price,selling_price,is_active&limit=0",
+    "status": 200,
+    "body": "[]"
+  },
+  {
+    "path": "/rest/v1/integrity_connection_probe?select=*&limit=0",
+    "status": 404,
+    "body": "{\"code\":\"PGRST205\",\"details\":null,\"hint\":null,\"message\":\"Could not find the table 'public.integrity_connection_probe' in the schema cache\"}"
+  }
+]

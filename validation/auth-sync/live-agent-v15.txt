@@ -1,0 +1,22 @@
+PASS: incoming delivery is visible but not sellable
+PASS: unrelated agent sees no delivery
+PASS: owner cannot accept on behalf of destination agent
+PASS: accepted stock credited exactly once after retry
+PASS: missing customer phone rejected
+PASS: blank required note rejected
+PASS: agent cannot receive into business cash
+PASS: agent receipt uses initials and sequence
+PASS: blank customer retained and phone normalized
+PASS: bank payment does not increase agent held money
+PASS: outgoing stock reserved before recipient acceptance
+PASS: reserved units cannot be sold again
+PASS: agent-to-agent transfer requires acceptance
+PASS: damage cannot be sent to another agent
+PASS: agent cannot approve damage
+PASS: accountant receives damage notification
+PASS: damage approval removes reserved damaged units
+PASS: simultaneous agents with same initials have unique sequential receipts
+PASS: each agent sees only their own held money
+PASS: agent snapshot hides cost fields
+PASS: agent cannot purchase stock
+PASS: rejected delivery releases reservation

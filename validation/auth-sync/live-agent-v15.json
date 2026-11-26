@@ -1,0 +1,32 @@
+{
+  "passed": 22,
+  "checks": [
+    "incoming delivery is visible but not sellable",
+    "unrelated agent sees no delivery",
+    "owner cannot accept on behalf of destination agent",
+    "accepted stock credited exactly once after retry",
+    "missing customer phone rejected",
+    "blank required note rejected",
+    "agent cannot receive into business cash",
+    "agent receipt uses initials and sequence",
+    "blank customer retained and phone normalized",
+    "bank payment does not increase agent held money",
+    "outgoing stock reserved before recipient acceptance",
+    "reserved units cannot be sold again",
+    "agent-to-agent transfer requires acceptance",
+    "damage cannot be sent to another agent",
+    "agent cannot approve damage",
+    "accountant receives damage notification",
+    "damage approval removes reserved damaged units",
+    "simultaneous agents with same initials have unique sequential receipts",
+    "each agent sees only their own held money",
+    "agent snapshot hides cost fields",
+    "agent cannot purchase stock",
+    "rejected delivery releases reservation"
+  ],
+  "isolated_business": "8d6d1dc0-18c8-4e6b-aada-722f19779d83",
+  "fixtures_cleaned": true,
+  "real_business_records_modified": false,
+  "remaining_test_businesses": 0,
+  "remaining_test_users": 0
+}

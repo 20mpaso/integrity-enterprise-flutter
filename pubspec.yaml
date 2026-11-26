@@ -1,0 +1,24 @@
+name: integrity_flutter
+description: Offline stock, sales and agent accounting for Integrity Enterprise.
+publish_to: none
+version: 1.7.0+12
+environment:
+  sdk: '>=3.9.0 <4.0.0'
+dependencies:
+  qr: 3.0.2
+  http: 1.6.0
+  supabase: 2.16.5
+  flutter:
+    sdk: flutter
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.png
+    - assets/receipt-reference.png
+  fonts:
+    - family: Manrope
+      fonts:
+        - asset: assets/fonts/Manrope.ttf

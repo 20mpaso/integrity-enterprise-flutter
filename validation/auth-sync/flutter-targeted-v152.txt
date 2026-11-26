@@ -1,0 +1,14 @@
+00:00 +0: loading /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/cloud_auth_test.dart
+00:00 +0: password is never persisted; disk failure prevents ready login
+00:00 +1: recent offline account restores but lease expires while app remains open
+00:00 +2: server revocation clears session and preserves unsynced document
+00:00 +3: mismatched cached identity and forced password changes cannot open offline
+00:00 +4: SDK sign-out closes privileged controller state
+00:00 +5: eight-character personal password opens and persists the new session
+00:00 +6: expired password-change session returns to login instead of looping
+00:00 +7: failed secure save after password change keeps workspace closed
+00:00 +8: first-login password confirmation enters business without another login
+00:01 +9: create user accepts blank email and preserves a chosen password including spaces
+00:02 +10: owner reset requires matching chosen temporary passwords
+00:02 +11: username screen fits a narrow phone and large text
+00:02 +12: All tests passed!

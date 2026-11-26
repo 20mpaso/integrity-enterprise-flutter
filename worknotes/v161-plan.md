@@ -1,0 +1,7 @@
+# Active v1.6.1 work — 18 November 2026
+User requested agent Send Cash in Hand, amount/destination/photo; owner/accountant receive notification then one-time image viewing/deletion; agent More note removal; accountant no Manage Locations; manager reports Daily/Weekly/Monthly/Yearly, stock carry-forward/damage, selected-agent full report.
+Planned version 1.6.1+11 preserves original signer. Baseline checkpoint18.
+Cash send immediately moves held cash to internal in_transit account, receipt moves in_transit to chosen bank/wallet. Two separate immutable ledger entries, serialized business lock, idempotent commands. Sending is offline-capable; receive/view requires online. No balances duplicated on retries.
+Dedicated private cash-proof bucket: agent upload/duplicate-check only, no manager direct downloads. Edge function authenticates JWT/session/role then claims photo atomically across managers; downloads, deletes via Storage API, finalizes consumed state before responding bytes. No stored/public URLs. At most one successful response; network loss after deletion may prevent viewing. All cash records retained. Sale proof photos remain unchanged.
+Backend location-management list/save owner-only; district snapshot picker stays available to agents/accountants. Reports use normalized stock/cash journal timestamps (CAT), pending excluded. Admin selected-agent reports use same AgentReport helper. Cash sent counts at send date, not twice on receipt.
+Nothing new deployed yet. Save checkpoint during implementation and before deployment/build.

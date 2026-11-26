@@ -1,0 +1,9 @@
+{
+  "status": "blocked_by_automatic_approval_review",
+  "reason": "Additional test would create persistent QA accounts and transactions in live project",
+  "tests_executed": 0,
+  "setup_fixture_removed": true,
+  "remaining_test_users": 0,
+  "remaining_test_businesses": 0,
+  "real_business_records_modified": false
+}

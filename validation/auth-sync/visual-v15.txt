@@ -1,0 +1,3 @@
+00:00 +0: loading /workspace/scratch/61db85cbdb30/work/IntegrityEnterpriseFlutter/test/capture_v15_test.dart
+00:00 +0: Capture agent v1.5 screens
+00:02 +1: All tests passed!
